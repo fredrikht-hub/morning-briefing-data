@@ -1,7 +1,7 @@
 {
   "dato": "2026-12-30",
   "dato_norsk": "Onsdag 30. desember 2026",
-  "generert_kl": "20:04",
+  "generert_kl": "22:33",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
@@ -19,24 +19,24 @@
       "engelsk_kilde": true
     },
     {
-      "tittel": "VIX er på sitt laveste nivå siden oktober – og det kan bety trøbbel for aksjer i det nye året",
+      "tittel": "Aksjene ble billigere i 2026 uten å falle. Men ikke bli for begeistret ennå.",
       "kilde": "MarketWatch",
-      "tid": "19:01",
-      "lenke": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "tid": "20:21",
+      "lenke": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Google sier at Gemini-hackingen var vesentlig. De har ikke oppgitt hvorfor",
+      "tittel": "Palantir styrker båndene til det amerikanske forsvaret, og Pentagon-inntektene fra KI forventes å dobles i 2027, sier en analytiker",
+      "kilde": "MarketWatch",
+      "tid": "20:11",
+      "lenke": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Slik bruker Trump Venezuelas olje til å presse på for et regimeskifte på Cuba",
       "kilde": "CNBC Top News",
-      "tid": "18:24",
-      "lenke": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "SpaceX skal ha brukt Anthropics modeller til å trene Grok uten tillatelse",
-      "kilde": "Hacker News",
-      "tid": "19:30",
-      "lenke": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "tid": "16:35",
+      "lenke": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
       "engelsk_kilde": true
     }
   ],
@@ -68,14 +68,21 @@
     ],
     "MARKEDER": [
       {
-        "tittel": "VIX er på sitt laveste nivå siden oktober – og det kan bety trøbbel for aksjer i det nye året",
+        "tittel": "Aksjene ble billigere i 2026 uten å falle. Men ikke bli for begeistret ennå.",
         "kilde": "MarketWatch",
-        "tid": "19:01",
-        "lenke": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+        "tid": "20:21",
+        "lenke": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Wall Street faller: Fed åpner for flere rentehevinger",
+        "tittel": "Palantir styrker båndene til det amerikanske forsvaret, og Pentagon-inntektene fra KI forventes å dobles i 2027, sier en analytiker",
+        "kilde": "MarketWatch",
+        "tid": "20:11",
+        "lenke": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Wall Street: Falt for tredje dag på rad",
         "kilde": "E24",
         "tid": "14:30",
         "lenke": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler?utm_medium=rss",
@@ -92,13 +99,6 @@
       }
     ],
     "TEKNOLOGI": [
-      {
-        "tittel": "SpaceX skal ha brukt Anthropics modeller til å trene Grok uten tillatelse",
-        "kilde": "Hacker News",
-        "tid": "19:30",
-        "lenke": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
-        "engelsk_kilde": true
-      },
       {
         "tittel": "Google sier at Gemini-hackingen var vesentlig. De har ikke oppgitt hvorfor",
         "kilde": "CNBC Top News",
@@ -132,6 +132,69 @@
     ],
     "VILLKORT": [
       {
+        "tittel": "Snap godtar å betale opptil 500 millioner dollar i forlik med delstatenes justisministre angående barns bruk av sosiale medier",
+        "kilde": "CNBC Top News",
+        "tid": "22:21",
+        "lenke": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Raknet fullstendig etter utvisning: – Ødelegger for laget",
+        "kilde": "NRK Nyheter",
+        "tid": "22:17",
+        "lenke": "https://www.nrk.no/artikkel/raknet-fullstendig-etter-utvisning-odelegger-for-laget-1537280",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Kryptografiens hovedpersonsyndrom-problem",
+        "kilde": "Hacker News",
+        "tid": "21:55",
+        "lenke": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Fikk oppdrettsanlegg til jul: – En stor sorg",
+        "kilde": "NRK Nyheter",
+        "tid": "21:20",
+        "lenke": "https://www.nrk.no/artikkel/fikk-oppdrettsanlegg-til-jul-en-stor-sorg-1537075",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Dovrebana stengt mellom Lillehammer og Moelv",
+        "kilde": "NRK Nyheter",
+        "tid": "21:18",
+        "lenke": "https://www.nrk.no/artikkel/dovrebana-stengt-mellom-lillehammer-og-moelv-1537283",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Dovrebanen stengt ved Mjøsa – 800 passasjerer rammet",
+        "kilde": "NRK Nyheter",
+        "tid": "21:15",
+        "lenke": "https://www.nrk.no/nyheter/dovrebanen-stengt-ved-mjosa-_-800-passasjerer-rammet-1.18099095",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Grace: et systemspråk som beviser sin egen kode",
+        "kilde": "Hacker News",
+        "tid": "21:11",
+        "lenke": "https://grace.egoist.dev/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "«Jeg har ikke noe økonomisk sikkerhetsnett»: Jeg er 66 år, er avhengig av trygden og har bare 500 dollar i oppsparte midler. Hvilket håp har jeg?",
+        "kilde": "MarketWatch",
+        "tid": "20:15",
+        "lenke": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "RSS er det beste nettverket/den beste plattformen/protokollen for sosiale medier, og her er grunnen til det",
+        "kilde": "Hacker News",
+        "tid": "20:12",
+        "lenke": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "engelsk_kilde": true
+      },
+      {
         "tittel": "«Jeg jobber fulltid»: Jeg har en månedlig inntekt på 4 000 dollar og en gjeld på 146 000 dollar. Hvordan kommer jeg meg ut av dette hullet som 69-åring?",
         "kilde": "MarketWatch",
         "tid": "20:00",
@@ -139,10 +202,17 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "«Jeg fant ham mens han undersøkte en tur til Japan»: Min 62 år gamle mann ønsker å pensjonere seg. Er det egoistisk å be ham vente?",
+        "tittel": "«Jeg fant ham mens han undersøkte en tur til Japan»: Mannen min, 62, ønsker å pensjonere seg. Er det egoistisk å be ham vente?",
         "kilde": "MarketWatch",
         "tid": "20:00",
         "lenke": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Terminalgrafikksett",
+        "kilde": "Hacker News",
+        "tid": "19:51",
+        "lenke": "https://www.tgk.dev/",
         "engelsk_kilde": true
       },
       {
@@ -153,52 +223,24 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Referater viser at Fed-tjenestemenn ser for seg flere rentehevinger fremover, og at noen er åpne for større endringer.",
+        "tittel": "Fed-tjenestepersoner ser flere rentehevinger i vente, og noen er åpne for større grep, viser referatene",
         "kilde": "CNBC Top News",
         "tid": "19:43",
         "lenke": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "«Dette holder meg våken om natten»: Kan skurkeaktige KI-agenter tømme bankkontoen min og livsoppsparte midler?",
+        "tittel": "To adskilte bevis for Riemann-hypotesen i constantterm/gln, ingen Challenge.lean",
+        "kilde": "Hacker News",
+        "tid": "19:38",
+        "lenke": "https://massr.net/maths/two-synthetic-rh/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "«Dette holder meg våken om natten»: Kan skurkaktige KI-agenter tømme bankkontoen min og livsoppsparte midler?",
         "kilde": "MarketWatch",
         "tid": "19:30",
         "lenke": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Bør en 35-åring kjøpe en mobilhjem? Kan du saksøke utleieren din for ikke å ha reparert heisen? Dette var våre mest leste Dollar Signs-spalter i 2026.",
-        "kilde": "MarketWatch",
-        "tid": "19:28",
-        "lenke": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Imperfektum: Kunsten å fortelle hele historien",
-        "kilde": "Hacker News",
-        "tid": "19:22",
-        "lenke": "https://yalereview.org/article/yiyun-li-past-imperfect",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Snap samtykker i å betale opptil 500 millioner dollar i forlik med delstatenes justisministre angående barns bruk av sosiale medier",
-        "kilde": "CNBC Top News",
-        "tid": "19:20",
-        "lenke": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Show HN: Strict – Peer-to-peer-skjermdeling for Mac drevet av Tailscale",
-        "kilde": "Hacker News",
-        "tid": "19:16",
-        "lenke": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Middag med Rasputin (1924)",
-        "kilde": "Hacker News",
-        "tid": "19:16",
-        "lenke": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
         "engelsk_kilde": true
       },
       {
@@ -209,25 +251,11 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Claude 5.6 forbyr nå slektsforskning",
-        "kilde": "Hacker News",
-        "tid": "19:13",
-        "lenke": "https://imgur.com/a/3YQon9a",
-        "engelsk_kilde": true
-      },
-      {
         "tittel": "Fed-referatet: Åpner for ny renteheving i januar",
         "kilde": "E24",
         "tid": "19:02",
         "lenke": "https://e24.no/internasjonal-oekonomi/i/yz7WW2/fed-referatet-aapner-for-ny-renteheving-i-januar?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Broren min tok vennligst inn faren vår – men nå kaster han søstrene mine ut av familiehjemmet vårt. Hva kan jeg gjøre?",
-        "kilde": "MarketWatch",
-        "tid": "19:00",
-        "lenke": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-        "engelsk_kilde": true
       },
       {
         "tittel": "Referat fra Federal Open Market Committee, 8.–9. desember 2026",
@@ -293,28 +321,7 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "TV 2: Én pågrepet for Hermès-tyveri",
-        "kilde": "NRK Nyheter",
-        "tid": "13:58",
-        "lenke": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Slik var kong Haralds siste år",
-        "kilde": "NRK Nyheter",
-        "tid": "13:56",
-        "lenke": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Dødsulykke på Strandafjellet",
-        "kilde": "NRK Nyheter",
-        "tid": "13:36",
-        "lenke": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Sensasjonell domstolsavgjørelse feller en av kryptos mest populære handler",
+        "tittel": "Sensasjonell domstolsavgjørelse feller en av kryptos heteste handler",
         "kilde": "CNBC Top News",
         "tid": "13:25",
         "lenke": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
@@ -332,13 +339,6 @@
         "kilde": "E24",
         "tid": "11:23",
         "lenke": "https://e24.no/boers-og-finans/i/PvRKyb/comeback-for-boersnoteringer-flest-siden-2021?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fann plasttau i endetarmen på den døde kvalen",
-        "kilde": "NRK Nyheter",
-        "tid": "11:10",
-        "lenke": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233",
         "engelsk_kilde": false
       },
       {
