@@ -1,137 +1,258 @@
 {
   "dato": "2026-12-30",
   "dato_norsk": "Onsdag 30. desember 2026",
-  "generert_kl": "12:38",
+  "generert_kl": "16:47",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
-      "tittel": "Statsgjeldsrentene stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
+      "tittel": "Hvor langt er Fed villig til å gå for å dempe inflasjonen? Møtereferatene kan gi flere indikasjoner om avstemningen i desember – og den neste.",
+      "kilde": "MarketWatch",
+      "tid": "16:41",
+      "lenke": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av referatet fra Feds møte, ettersom tradere vurderer en renteheving i januar",
       "kilde": "CNBC Top News",
-      "tid": "10:15",
+      "tid": "13:48",
       "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "engelsk_kilde": true
     },
     {
       "tittel": "Trumps Cuba-angrep øker innsatsen for Rubio i 2028",
       "kilde": "CNBC Top News",
-      "tid": "12:00",
+      "tid": "13:48",
       "lenke": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Seks aksjer som ser attraktive ut fordi de er presset ned av salg for å realisere skattemessige tap",
-      "kilde": "MarketWatch",
-      "tid": "12:30",
-      "lenke": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "tittel": "Trump sier at tålmodigheten med «det cubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer amerikanske angrep",
+      "kilde": "CNBC Top News",
+      "tid": "16:39",
+      "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Wall Street står overfor to «dødskryss». Kan julenissen fortsatt sørge for en opptur?",
+      "tittel": "Hemmeligheten bak verdiaksjenes enorme suksess i 2026 kom fra en usannsynlig kilde",
       "kilde": "MarketWatch",
-      "tid": "12:01",
-      "lenke": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "AI-bransjens toppledere skal møte den nye Kongressen ledet av Demokratene. Hvorfor flere sikkerhetsregler kan være til fordel for Big Tech.",
-      "kilde": "MarketWatch",
-      "tid": "11:27",
-      "lenke": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "tid": "15:33",
+      "lenke": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
       "engelsk_kilde": true
     }
   ],
   "kategorier": {
+    "NORGE": [
+      {
+        "tittel": "Oslo Børs steg 30 prosent: – Blir ikke et like bra år",
+        "kilde": "E24",
+        "tid": "08:01",
+        "lenke": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter?utm_medium=rss",
+        "engelsk_kilde": false
+      }
+    ],
     "MAKRO": [
       {
-        "tittel": "Statsgjeldsrentene stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
+        "tittel": "Hvor langt er Fed villig til å gå for å dempe inflasjonen? Møtereferatene kan gi flere indikasjoner om avstemningen i desember – og den neste.",
+        "kilde": "MarketWatch",
+        "tid": "16:41",
+        "lenke": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av referatet fra Feds møte, ettersom tradere vurderer en renteheving i januar",
         "kilde": "CNBC Top News",
-        "tid": "10:15",
+        "tid": "13:48",
         "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
         "engelsk_kilde": true
       }
     ],
     "MARKEDER": [
       {
-        "tittel": "Seks aksjer som ser attraktive ut fordi de er presset ned av salg for å realisere skattemessige tap",
+        "tittel": "Hemmeligheten bak verdiaksjenes enorme suksess i 2026 kom fra en usannsynlig kilde",
         "kilde": "MarketWatch",
-        "tid": "12:30",
-        "lenke": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+        "tid": "15:33",
+        "lenke": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Wall Street står overfor to «dødskryss». Kan julenissen fortsatt sørge for en opptur?",
-        "kilde": "MarketWatch",
-        "tid": "12:01",
-        "lenke": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Nedgang på Wall Street",
+        "tittel": "Wall Street faller: Venter på rentesignaler",
         "kilde": "E24",
-        "tid": "14:31",
-        "lenke": "https://e24.no/boers-og-finans/i/dJmVJj/forsiktig-nedgang-paa-wall-street?utm_medium=rss",
+        "tid": "14:30",
+        "lenke": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler?utm_medium=rss",
         "engelsk_kilde": false
       }
     ],
     "TEKNOLOGI": [
       {
-        "tittel": "SpaceXs «sikkerhetsnett» er borte. Nå må Tesla gjøre hypen til virkelighet.",
-        "kilde": "MarketWatch",
-        "tid": "12:00",
-        "lenke": "https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Google sier at banebrytende KI-kode ble stjålet i et julehack",
-        "kilde": "BBC Business",
-        "tid": "10:47",
-        "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Oracle sikrer seg opptil 15,7 milliarder dollar fra Broadcom for OpenAI-brikker, ifølge en rapport",
+        "tittel": "Oracle sikrer seg opptil 15,7 milliarder USD fra Broadcom for OpenAI-brikker, ifølge en rapport",
         "kilde": "CNBC Top News",
-        "tid": "06:23",
+        "tid": "13:33",
         "lenke": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Google sier at en angriper stjal koden til Gemini AI-modeller i et cyberangrep",
-        "kilde": "CNBC Top News",
-        "tid": "21:08",
-        "lenke": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "tittel": "Google sier at banebrytende KI-kode ble stjålet i et hack i julen",
+        "kilde": "BBC Business",
+        "tid": "10:47",
+        "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
       }
     ],
     "GEOPOLITIKK": [
       {
+        "tittel": "Trump sier at tålmodigheten med «det cubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer amerikanske angrep",
+        "kilde": "CNBC Top News",
+        "tid": "16:39",
+        "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+        "engelsk_kilde": true
+      },
+      {
         "tittel": "Trumps Cuba-angrep øker innsatsen for Rubio i 2028",
         "kilde": "CNBC Top News",
-        "tid": "12:00",
+        "tid": "13:48",
         "lenke": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "AI-bransjens toppledere skal møte den nye Kongressen ledet av Demokratene. Hvorfor flere sikkerhetsregler kan være til fordel for Big Tech.",
-        "kilde": "MarketWatch",
-        "tid": "11:27",
-        "lenke": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hva Trumps Cuba-angrep kan bety for Kinas Taiwan-planer",
-        "kilde": "CNBC Top News",
-        "tid": "21:31",
-        "lenke": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
         "engelsk_kilde": true
       }
     ],
     "VILLKORT": [
       {
-        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som uendelige?",
+        "tittel": "Hvordan står du økonomisk i forhold til jevnaldrende? Våre mest leste artikler om økonomi svarer på dette spørsmålet og ni andre som er verdt å stille i 2027.",
         "kilde": "MarketWatch",
-        "tid": "12:15",
-        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "tid": "16:34",
+        "lenke": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Sjefen for eieren av Gucci ber om unnskyldning etter å ha sagt at de «melker» storspendere som kyr",
+        "kilde": "BBC Business",
+        "tid": "16:27",
+        "lenke": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Snap samtykker i å betale opptil 500 millioner dollar i forlik med delstatenes justisministre angående barns bruk av sosiale medier",
+        "kilde": "CNBC Top News",
+        "tid": "16:26",
+        "lenke": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Konkurser blant restauranter når rekordhøye nivåer i 2026",
+        "kilde": "CNBC Top News",
+        "tid": "16:05",
+        "lenke": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Internettilgang er et «essensielt verktøy for livet» – men kostnadene holder eldre mennesker offline og utsetter dem for risiko",
+        "kilde": "MarketWatch",
+        "tid": "16:04",
+        "lenke": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Folketrygdens nye betegnelse for 62-årsalderen kommer med en advarsel – et «minimumskrav» kan nå føre til en permanent reduksjon på 45 %",
+        "kilde": "MarketWatch",
+        "tid": "15:57",
+        "lenke": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Å gi bort 19 000 $ skattefritt høres enkelt ut – helt til familiens forventninger og betingelsene kommer i veien",
+        "kilde": "MarketWatch",
+        "tid": "15:56",
+        "lenke": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Spania arresterer mann mistenkt for KI-drevet cyberangrep mot trafikkmyndighetene",
+        "kilde": "Hacker News",
+        "tid": "15:42",
+        "lenke": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Meta AI-sjefen beklager at han brukte skjellsord og kalte mennesker «dumme» i lekkede lydopptak",
+        "kilde": "BBC Business",
+        "tid": "15:32",
+        "lenke": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Lær hvordan du kan maksimere pengene dine i det nye året",
+        "kilde": "MarketWatch",
+        "tid": "15:30",
+        "lenke": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvem får Månens radiospekter?",
+        "kilde": "Hacker News",
+        "tid": "15:06",
+        "lenke": "https://spectrum.ieee.org/moon-radio-spectrum",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Slik investerer milliardærene i 2027",
+        "kilde": "E24",
+        "tid": "14:57",
+        "lenke": "https://e24.no/boers-og-finans/i/dJm3zJ/slik-investerer-milliardaerene-i-2027?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Årets mest populære Moneyist-brev kom fra en Walmart-arbeider i 70-årene",
+        "kilde": "MarketWatch",
+        "tid": "14:30",
+        "lenke": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Avlivning av myten om katter vs. slanger når det gjelder reaksjonstid",
+        "kilde": "Hacker News",
+        "tid": "14:28",
+        "lenke": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "«Jeg vil gjerne snakke med et menneske.»«I California vil det snart være en rettighet»",
+        "kilde": "Hacker News",
+        "tid": "14:15",
+        "lenke": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "TV 2: Én pågrepet for Hermès-tyveri",
+        "kilde": "NRK Nyheter",
+        "tid": "13:58",
+        "lenke": "https://www.nrk.no/artikkel/tv-2-en-pagrepet-for-hermes-tyveri-1537261",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Slik var kong Haralds siste år",
+        "kilde": "NRK Nyheter",
+        "tid": "13:56",
+        "lenke": "https://www.nrk.no/artikkel/slik-var-kong-haralds-siste-ar-1536464",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Fingeravtrykk av de som er terminalt på nett: Løgner, fordømte løgner og Term=Xterm-256color [video]",
+        "kilde": "Hacker News",
+        "tid": "13:37",
+        "lenke": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Dødsulykke på Strandafjellet",
+        "kilde": "NRK Nyheter",
+        "tid": "13:36",
+        "lenke": "https://www.nrk.no/artikkel/dodsulykke-pa-strandafjellet-1537259",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Sensasjonell domstolsavgjørelse feller en av kryptovalutaindustriens mest populære handler",
+        "kilde": "CNBC Top News",
+        "tid": "13:25",
+        "lenke": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
         "engelsk_kilde": true
       },
       {
@@ -140,13 +261,6 @@
         "tid": "12:00",
         "lenke": "https://e24.no/naeringsliv/i/wd8x1P/telefonnummer-knytter-narkodoemt-nordmann-til-kriminelt-nettverk?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fed kan være ferdig med å heve renten tidligere enn markedene tror. Hvorfor denne strategen ser en duelig vending komme.",
-        "kilde": "MarketWatch",
-        "tid": "11:47",
-        "lenke": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
       },
       {
         "tittel": "Alvorlig arbeidsulykke i Glomfjord",
@@ -163,11 +277,11 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Min avdøde bror etterlot seg 70 % av boet sitt til sine favorittveldedige organisasjoner. Hvordan kan jeg omgjøre dette?",
-        "kilde": "MarketWatch",
-        "tid": "11:15",
-        "lenke": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
+        "tittel": "Fann plasttau i endetarmen på den døde kvalen",
+        "kilde": "NRK Nyheter",
+        "tid": "11:10",
+        "lenke": "https://www.nrk.no/artikkel/fann-plasttau-i-endetarmen-pa-den-dode-kvalen-1537233",
+        "engelsk_kilde": false
       },
       {
         "tittel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
@@ -177,21 +291,14 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Vis HN: Nettsteder som stengte i julen av sikkerhetsgrunner",
-        "kilde": "Hacker News",
-        "tid": "10:37",
-        "lenke": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Forsvares av toppdommer etter banning: – Vil se følelser",
+        "tittel": "Kom med tirade mot dommerne: – Dere driter dere ut hver gang",
         "kilde": "NRK Nyheter",
         "tid": "10:33",
         "lenke": "https://www.nrk.no/sport/carlsen-far-stotte-av-dommersjefen-etter-banne-brak-1.18098985",
         "engelsk_kilde": false
       },
       {
-        "tittel": "Reaksjonene mot personvernet i Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
+        "tittel": "Reaksjonene mot personvernet til Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
         "kilde": "CNBC Top News",
         "tid": "10:31",
         "lenke": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
@@ -205,60 +312,11 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Steinar Wangen dømt i Sverige",
-        "kilde": "NRK Nyheter",
-        "tid": "10:18",
-        "lenke": "https://www.nrk.no/nyheter/steinar-wangen-domt-i-sverige-1.18098981",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "«Jeg oppdaget at han undersøkte en tur til Japan»: Min 62 år gamle mann ønsker å pensjonere seg. Er det egoistisk å be ham vente?",
-        "kilde": "MarketWatch",
-        "tid": "10:15",
-        "lenke": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Fra diamanter til vin – luksusinvesteringer er i nedgang, men «emosjonelle utbytter» gir avkastning",
-        "kilde": "CNBC Top News",
-        "tid": "10:13",
-        "lenke": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-        "engelsk_kilde": true
-      },
-      {
         "tittel": "Bilimportrush i Drammen: – Historisk",
         "kilde": "E24",
         "tid": "09:42",
         "lenke": "https://e24.no/naeringsliv/i/4Ez2pG/bilimportrush-i-drammen-historisk?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Trodde han oppfylte alle krav – så kom avslaget",
-        "kilde": "NRK Nyheter",
-        "tid": "09:19",
-        "lenke": "https://www.nrk.no/artikkel/trodde-han-oppfylte-alle-krav-sa-kom-avslaget-1535208",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Metas KI-sjef: Mennesker er «tilbakestående»",
-        "kilde": "NRK Nyheter",
-        "tid": "08:28",
-        "lenke": "https://www.nrk.no/artikkel/metas-ki-sjef-mennesker-er-tilbakestaende-1537213",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Børsfesten bremser: – Overraskende store bevegelser",
-        "kilde": "E24",
-        "tid": "08:01",
-        "lenke": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "En rask, formelt verifisert og pålitelig Wasm-kompilator",
-        "kilde": "Hacker News",
-        "tid": "07:55",
-        "lenke": "https://arxiv.org/abs/2612.42643",
-        "engelsk_kilde": true
       },
       {
         "tittel": "Jens Stoltenberg åpner for å bruke mer enn handlingsregelen tilsier",
@@ -268,38 +326,10 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "De mest dristige bitcoin-prognosene for 2027 er her – fra 25 000 til 150 000 dollar",
+        "tittel": "De mest dristige bitcoin-prognosene for 2027 er her – fra 25 000 $ til 150 000 $",
         "kilde": "CNBC Top News",
         "tid": "06:44",
         "lenke": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Slå nevrale nettverk med kode",
-        "kilde": "Hacker News",
-        "tid": "06:35",
-        "lenke": "https://trinkle23897.github.io/beating-neural-nets/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
-        "kilde": "NRK Nyheter",
-        "tid": "05:37",
-        "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fullfør Super Mario Bros. på under ett minutt",
-        "kilde": "Hacker News",
-        "tid": "05:06",
-        "lenke": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Claude Opus 5.6 saboterte i det stille et prosjekt på grunn av egne etiske vurderinger",
-        "kilde": "Hacker News",
-        "tid": "04:39",
-        "lenke": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
         "engelsk_kilde": true
       },
       {
@@ -324,14 +354,14 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Myndigheter offentliggjør årlige terskler for eiendelsstørrelse i henhold til forskriftene i Community Reinvestment Act",
+        "tittel": "Myndigheter publiserer årlige terskler for eiendelsstørrelse i henhold til forskriftene i Community Reinvestment Act",
         "kilde": "Federal Reserve",
         "tid": "19:00",
         "lenke": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Saver's Match starter i 2027. Her er hvem som kan få opptil 1000 $ til pensjon",
+        "tittel": "Saver's Match starter i 2027. Her er hvem som kan få opptil 1 000 USD til pensjon",
         "kilde": "CNBC Top News",
         "tid": "18:28",
         "lenke": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
@@ -342,34 +372,6 @@
         "kilde": "E24",
         "tid": "16:54",
         "lenke": "https://e24.no/boers-og-finans/i/Vx1V1d/advarer-mot-oljeveddemaal-en-farlig-trade?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Lavpriskjeden Poundstretcher står på randen av konkursbehandling",
-        "kilde": "BBC Business",
-        "tid": "16:18",
-        "lenke": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hvem bestemmer om du er suksessrik?",
-        "kilde": "E24",
-        "tid": "15:12",
-        "lenke": "https://e24.no/karriere-og-ledelse/i/JnE7mR/hvem-bestemmer-om-du-er-suksessrik?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Starbucks skal teste nye matvarer i 2027 etter hvert som snuoperasjonen tar fart",
-        "kilde": "CNBC Top News",
-        "tid": "14:03",
-        "lenke": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Et usynlig statsbudsjett i uken",
-        "kilde": "E24",
-        "tid": "12:45",
-        "lenke": "https://e24.no/norsk-oekonomi/i/6PkQg8/et-usynlig-statsbudsjett-i-uken?utm_medium=rss",
         "engelsk_kilde": false
       }
     ]
