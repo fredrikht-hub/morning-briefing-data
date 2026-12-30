@@ -1,350 +1,369 @@
 {
-  "dato": "2026-11-20",
-  "dato_norsk": "Fredag 20. november 2026",
-  "generert_kl": "20:57",
+  "dato": "2026-12-30",
+  "dato_norsk": "Onsdag 30. desember 2026",
+  "generert_kl": "11:05",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
-      "tittel": "Trump sier at han diskuterte Jensen Huang med Xi, noe som tilsynelatende er i strid med Bessent",
+      "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
       "kilde": "CNBC Top News",
-      "tid": "19:15",
-      "lenke": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
+      "tid": "10:15",
+      "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Nvidia-aksjen faller 12 % og opplever den lengste ukentlige tapsserien siden finanskrisen i 2008",
+      "tittel": "Trump sier at tålmodigheten med «det kubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer de amerikanske angrepene",
       "kilde": "CNBC Top News",
-      "tid": "19:54",
-      "lenke": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+      "tid": "09:57",
+      "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Trump lover å hindre amerikanske selskaper i å bygge datasentre i utlandet og truer med «enorm skatt»",
-      "kilde": "CNBC Top News",
-      "tid": "20:47",
-      "lenke": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "Trump sier at han fortsatt har tillit til Lutnick",
-      "kilde": "CNBC Top News",
-      "tid": "20:52",
-      "lenke": "https://www.cnbc.com/2026/11/20/trump-lutnick-commerce-china-ai.html",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "Trump truer med forbud mot at amerikanske selskaper bygger KI-datasentre utenlands",
+      "tittel": "Google sier at banebrytende KI-kode ble stjålet i et julehack",
       "kilde": "BBC Business",
-      "tid": "20:54",
-      "lenke": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+      "tid": "10:47",
+      "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+      "kilde": "NRK Nyheter",
+      "tid": "04:50",
+      "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+      "engelsk_kilde": false
+    },
+    {
+      "tittel": "Reaksjonene mot personvernet til Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
+      "kilde": "CNBC Top News",
+      "tid": "10:31",
+      "lenke": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "engelsk_kilde": true
     }
   ],
   "kategorier": {
-    "NORGE": [
-      {
-        "tittel": "Satt i Kosovo og svindlet eldre norske kvinner: – Levd utsvevende liv med luksusvarer og sportsbiler",
-        "kilde": "NRK Nyheter",
-        "tid": "20:02",
-        "lenke": "https://www.nrk.no/rogaland/satt-i-kosovo-og-svindlet-85-eldre-norske-kvinner-1.18075626",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "«Ingen» så Norge knuse verdenseliten: – Det er litt trist",
-        "kilde": "NRK Nyheter",
-        "tid": "16:56",
-        "lenke": "https://www.nrk.no/sport/hopp_-_ingen_-sa-norge-knuse-verdenseliten-pa-lillehammer-1.18086088",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "SAS-streik over – sympatistreik i neste uke avblåses",
-        "kilde": "E24",
-        "tid": "10:33",
-        "lenke": "https://e24.no/naeringsliv/i/BrRewe/sas-streik-over-sympatistreiken-i-neste-uke-avblaases?utm_medium=rss",
-        "engelsk_kilde": false
-      }
-    ],
     "MAKRO": [
       {
-        "tittel": "Trump sier at han diskuterte Jensen Huang med Xi, noe som tilsynelatende er i strid med Bessent",
+        "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
         "kilde": "CNBC Top News",
-        "tid": "19:15",
-        "lenke": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Federal Reserve Board offentliggjør resultatene av en undersøkelse blant ledende finansansvarlige i banker om deres strategier og praksis for forvaltning av reservesaldoer",
-        "kilde": "Federal Reserve",
-        "tid": "15:00",
-        "lenke": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+        "tid": "10:15",
+        "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
         "engelsk_kilde": true
       }
     ],
     "MARKEDER": [
       {
-        "tittel": "Har solgt frokost i over 30 år på Wall Street: – Økonomien er dårlig",
+        "tittel": "Dow og S&P 500 ser sine første «dødskryss» siden april 2025",
+        "kilde": "MarketWatch",
+        "tid": "01:33",
+        "lenke": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Nedgang på Wall Street",
         "kilde": "E24",
-        "tid": "20:41",
-        "lenke": "https://e24.no/boers-og-finans/i/Wmb2Xd/har-solgt-frokost-i-over-30-aar-paa-wall-street-oekonomien-er-daarlig?utm_medium=rss",
+        "tid": "14:31",
+        "lenke": "https://e24.no/boers-og-finans/i/dJmVJj/forsiktig-nedgang-paa-wall-street?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Anthropic-aksjene faller etter en suksessrik børsdebut mens det bredere tech-salget fortsetter",
-        "kilde": "BBC Business",
-        "tid": "20:00",
-        "lenke": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Utsiktene for prediksjonsmarkeder for aksjer i 2026 svekkes midt i AI-salget",
-        "kilde": "CNBC Top News",
-        "tid": "19:59",
-        "lenke": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Bullmarkedet har et nytt problem. De «smarte pengene» selger",
-        "kilde": "CNBC Top News",
-        "tid": "14:15",
-        "lenke": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hermetikk og melk med lang holdbarhet øker detaljhandelsomsetningen etter lanseringen av «Vær forberedt»-kampanjen",
-        "kilde": "BBC Business",
-        "tid": "09:44",
-        "lenke": "https://www.bbc.co.uk/news/articles/ck053mzy2qqeo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
       }
     ],
     "TEKNOLOGI": [
       {
-        "tittel": "Nvidias regnskap under etterforskning av SEC, sier kilder",
-        "kilde": "Hacker News",
-        "tid": "20:22",
-        "lenke": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html",
+        "tittel": "Google sier at banebrytende KI-kode ble stjålet i et julehack",
+        "kilde": "BBC Business",
+        "tid": "10:47",
+        "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Nvidia-aksjen faller 12 % og opplever den lengste ukentlige tapsserien siden finanskrisen i 2008",
+        "tittel": "Oracle sikrer seg opptil 15,7 milliarder dollar fra Broadcom for OpenAI-brikker, ifølge en rapport",
         "kilde": "CNBC Top News",
-        "tid": "19:54",
-        "lenke": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+        "tid": "06:23",
+        "lenke": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Det har nettopp skjedd en massiv bearish handel i chipaksjene",
+        "tittel": "Google sier at en angriper stjal koden til Gemini AI-modeller i et cyberangrep",
         "kilde": "CNBC Top News",
-        "tid": "19:33",
-        "lenke": "https://www.cnbc.com/2026/11/20/a-massive-bearish-trade-just-happened-in-the-chip-stocks.html",
+        "tid": "21:08",
+        "lenke": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Nvidia-aksjen stuper etter rykter om etterforskning",
-        "kilde": "E24",
-        "tid": "19:25",
-        "lenke": "https://e24.no/boers-og-finans/i/7P0Myw/reuters-usas-finanstilsyn-gransker-nvidias-regnskapspaksis?utm_medium=rss",
-        "engelsk_kilde": false
       }
     ],
     "GEOPOLITIKK": [
       {
-        "tittel": "Trump truer med forbud mot at amerikanske selskaper bygger KI-datasentre utenlands",
-        "kilde": "BBC Business",
-        "tid": "20:54",
-        "lenke": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
+        "tittel": "Trump sier at tålmodigheten med «det kubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer de amerikanske angrepene",
+        "kilde": "CNBC Top News",
+        "tid": "09:57",
+        "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Trump sier at han fortsatt har tillit til Lutnick",
-        "kilde": "CNBC Top News",
-        "tid": "20:52",
-        "lenke": "https://www.cnbc.com/2026/11/20/trump-lutnick-commerce-china-ai.html",
-        "engelsk_kilde": true
+        "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+        "kilde": "NRK Nyheter",
+        "tid": "04:50",
+        "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+        "engelsk_kilde": false
       },
       {
-        "tittel": "Trump lover å hindre amerikanske selskaper i å bygge datasentre i utlandet og truer med «enorm skatt»",
-        "kilde": "CNBC Top News",
-        "tid": "20:47",
-        "lenke": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
+        "tittel": "AI-bransjens toppledere skal møte den nye demokrat-styrte Kongressen. Hvorfor flere sikkerhetsregler kan være til fordel for Big Tech.",
+        "kilde": "MarketWatch",
+        "tid": "23:11",
+        "lenke": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
         "engelsk_kilde": true
       }
     ],
     "VILLKORT": [
       {
-        "tittel": "Show HN: OpenComputer – et alternativ med åpen kildekode til Devin",
-        "kilde": "Hacker News",
-        "tid": "20:19",
-        "lenke": "https://github.com/diggerhq/opencomputer",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Inkling 2 Mini",
-        "kilde": "Hacker News",
-        "tid": "20:12",
-        "lenke": "https://thinkingmachines.ai/news/inkling-2-mini/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Bekjempelse av adversariell destillasjon",
-        "kilde": "Hacker News",
-        "tid": "20:11",
-        "lenke": "https://openai.com/index/combatting-adversarial-distillation/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Og likevel beveger den seg",
-        "kilde": "Hacker News",
-        "tid": "20:07",
-        "lenke": "https://signoregalilei.com/2026/11/20/and-yet-it-moves/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "19-åring beklaget etter kjempebrøler: «Shit happens»",
+        "tittel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
         "kilde": "NRK Nyheter",
-        "tid": "20:01",
-        "lenke": "https://www.nrk.no/sport/eliteserien_-glimt-herjet-med-molde-_-19-aring-beklaget-keeperblemme-1.18086123",
+        "tid": "10:53",
+        "lenke": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363",
         "engelsk_kilde": false
       },
       {
-        "tittel": "Jensen Huang skal vitne offentlig for Senatets bankutvalg, sier formann Scott",
+        "tittel": "Vis HN: Nettsteder som stengte i ferien av sikkerhetsgrunner",
+        "kilde": "Hacker News",
+        "tid": "10:37",
+        "lenke": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Forsvares av toppdommer etter banning: – Vil se følelser",
+        "kilde": "NRK Nyheter",
+        "tid": "10:33",
+        "lenke": "https://www.nrk.no/sport/carlsen-far-stotte-av-dommersjefen-etter-banne-brak-1.18098985",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Reaksjonene mot personvernet til Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
         "kilde": "CNBC Top News",
-        "tid": "19:42",
-        "lenke": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html",
+        "tid": "10:31",
+        "lenke": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "GTA 6 har solgt for 37 milliarder kroner",
-        "kilde": "E24",
-        "tid": "19:28",
-        "lenke": "https://e24.no/boers-og-finans/i/M5R2mK/gta-6-har-solgt-for-37-milliarder-kroner-opplyser-spillets-utgiver?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Gammel vikinggrav skjulte en overraskelse",
+        "tittel": "Steinar Wangen dømt for oppfordring til selvmord i Sverige",
         "kilde": "NRK Nyheter",
-        "tid": "19:16",
-        "lenke": "https://www.nrk.no/trondelag/gammel-vikinggrav-fra-orlandet-skjulte-en-overraskelse-1.18067374",
+        "tid": "10:20",
+        "lenke": "https://www.nrk.no/artikkel/steinar-wangen-domt-for-oppfordring-til-selvmord-i-sverige-1537239",
         "engelsk_kilde": false
       },
       {
-        "tittel": "Råd til småsparere: – Har vært veldig dyrt å sitte på utsiden",
-        "kilde": "E24",
-        "tid": "18:37",
-        "lenke": "https://e24.no/boers-og-finans/i/EbWqqG/raad-til-smaasparere-har-vaert-veldig-dyrt-aa-sitte-paa-utsiden?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Russarane rasar etter at superpar blir stengt ute: – Nynazisme",
+        "tittel": "Steinar Wangen dømt i Sverige",
         "kilde": "NRK Nyheter",
-        "tid": "18:29",
-        "lenke": "https://www.nrk.no/sport/russarar-blir-utestengde-fra-kunstlop-i-finland-_-moskva-rasar-1.18084544",
+        "tid": "10:18",
+        "lenke": "https://www.nrk.no/nyheter/steinar-wangen-domt-i-sverige-1.18098981",
         "engelsk_kilde": false
       },
       {
-        "tittel": "NYT: Huang ydmyket ansatte for å få dem til å jobbe mer",
-        "kilde": "E24",
-        "tid": "18:17",
-        "lenke": "https://e24.no/boers-og-finans/i/LoAQJ4/nyt-huang-ydmyket-ansatte-for-aa-faa-dem-til-aa-jobbe-mer?utm_medium=rss",
-        "engelsk_kilde": false
+        "tittel": "«Jeg oppdaget at han undersøkte en tur til Japan»: Min mann, 62, ønsker å pensjonere seg. Er det egoistisk å be ham vente?",
+        "kilde": "MarketWatch",
+        "tid": "10:15",
+        "lenke": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "engelsk_kilde": true
       },
       {
-        "tittel": "Setter foten ned for GTA: – Må tørre å ta samtalen",
-        "kilde": "NRK Nyheter",
-        "tid": "17:50",
-        "lenke": "https://www.nrk.no/sorlandet/far-sier-nei-til-gta-spilling_-_-ikke-ansvarlig-a-la-barna-bruke-det-1.18085165",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Byggekostnadene for datasentre stiger med 13 % i 2026",
+        "tittel": "Fra diamanter til vin – luksusinvesteringer er i nedgang, men «emosjonelle utbytter» gir avkastning",
         "kilde": "CNBC Top News",
-        "tid": "16:52",
-        "lenke": "https://www.cnbc.com/2026/11/20/data-center-construction-costs-soar-13-percent-in-2026.html",
+        "tid": "10:13",
+        "lenke": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Faisal Islam: Denne kostnadsbesparende avtalen mellom Storbritannia og EU betyr ikke at det vil følge lavere priser",
-        "kilde": "BBC Business",
-        "tid": "16:41",
-        "lenke": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo?at_medium=RSS&at_campaign=rss",
+        "tittel": "Slik bygget NFL-stjernen Rob Gronkowski denne eiendomsporteføljen på 13 millioner dollar etter en nøktern livsstil i sine første år som proff",
+        "kilde": "MarketWatch",
+        "tid": "10:03",
+        "lenke": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Kongen inviterer til takkekonsert etter kong Haralds gravferd",
-        "kilde": "NRK Nyheter",
-        "tid": "15:49",
-        "lenke": "https://www.nrk.no/nyheter/kongen-inviterer-til-takkekonsert-etter-kong-haralds-gravferd-1.18086069",
+        "tittel": "Bilimportrush i Drammen: – Historisk",
+        "kilde": "E24",
+        "tid": "09:42",
+        "lenke": "https://e24.no/naeringsliv/i/4Ez2pG/bilimportrush-i-drammen-historisk?utm_medium=rss",
         "engelsk_kilde": false
       },
       {
-        "tittel": "Airbnbs omstridte nye husregler trer i kraft",
-        "kilde": "BBC Business",
-        "tid": "15:48",
-        "lenke": "https://www.bbc.co.uk/news/articles/cmx278n2genyo?at_medium=RSS&at_campaign=rss",
+        "tittel": "Trodde han oppfylte alle krav – så kom avslaget",
+        "kilde": "NRK Nyheter",
+        "tid": "09:19",
+        "lenke": "https://www.nrk.no/artikkel/trodde-han-oppfylte-alle-krav-sa-kom-avslaget-1535208",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Metas KI-sjef: Mennesker er «tilbakestående»",
+        "kilde": "NRK Nyheter",
+        "tid": "08:28",
+        "lenke": "https://www.nrk.no/artikkel/metas-ki-sjef-mennesker-er-tilbakestaende-1537213",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Børsfesten bremser: – Overraskende store bevegelser",
+        "kilde": "E24",
+        "tid": "08:01",
+        "lenke": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "En rask, formelt verifisert og pålitelig Wasm-kompilator",
+        "kilde": "Hacker News",
+        "tid": "07:55",
+        "lenke": "https://arxiv.org/abs/2612.42643",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Warsh ønsker at Fed-tjenestepersoner skal snakke mindre. I stedet snakker de mer",
+        "tittel": "Cyberangrep mot asiatiske banker førte til uautoriserte overføringer på 20 millioner dollar. Kundene kan oppleve lengre ventetid",
         "kilde": "CNBC Top News",
-        "tid": "15:20",
-        "lenke": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
+        "tid": "07:50",
+        "lenke": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Nye milliarder til Norgespris: – Stor usikkerhet",
+        "tittel": "Jens Stoltenberg åpner for å bruke mer enn handlingsregelen tilsier",
         "kilde": "E24",
-        "tid": "14:15",
-        "lenke": "https://e24.no/energi-og-klima/i/r8A4Gw/nye-milliarder-til-norgespris-stor-usikkerhet?utm_medium=rss",
+        "tid": "07:50",
+        "lenke": "https://e24.no/norsk-oekonomi/i/qOR58L/jens-stoltenberg-aapner-for-aa-bryte-handlingsregelen?utm_medium=rss",
         "engelsk_kilde": false
       },
       {
-        "tittel": "GTA 6 fører til en økning i etterspørselen etter nedlastinger, ettersom det anslås at salget overstiger 2,3 milliarder dollar",
-        "kilde": "BBC Business",
-        "tid": "13:08",
-        "lenke": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
+        "tittel": "Økende investeringer i elektrisitet forvandler livet i den globale sør",
+        "kilde": "Hacker News",
+        "tid": "07:44",
+        "lenke": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Normal fortsetter veksten",
-        "kilde": "E24",
-        "tid": "11:15",
-        "lenke": "https://e24.no/naeringsliv/i/qOLeBo/normal-fortsetter-veksten?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Prislappen for kong Haralds gravferd: 279 millioner",
-        "kilde": "E24",
-        "tid": "10:52",
-        "lenke": "https://e24.no/norsk-oekonomi/i/7P01nV/prislappen-for-kong-haralds-gravferd-279-millioner?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Budsjettforhandlingene: – Er på et kritisk punkt",
-        "kilde": "E24",
-        "tid": "10:21",
-        "lenke": "https://e24.no/norsk-oekonomi/i/OypX4l/sv-lederen-kommer-ikke-til-aa-klare-budsjettfristen?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Bør KI vurdere kredittverdigheten vår?",
-        "kilde": "BBC Business",
-        "tid": "07:32",
-        "lenke": "https://www.bbc.co.uk/news/articles/c6d94pzk9vleo?at_medium=RSS&at_campaign=rss",
+        "tittel": "De mest dristige bitcoin-prognosene for 2027 er her – fra 25 000 $ til 150 000 $",
+        "kilde": "CNBC Top News",
+        "tid": "06:44",
+        "lenke": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "«Bløff»-quiz: Skjulte ord",
+        "tittel": "Slå nevrale nettverk med kode",
+        "kilde": "Hacker News",
+        "tid": "06:35",
+        "lenke": "https://trinkle23897.github.io/beating-neural-nets/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
         "kilde": "NRK Nyheter",
-        "tid": "05:00",
-        "lenke": "https://www.nrk.no/kultur/_bloff---quiz-og-bedrag__-episode-5_-skjulte-ord-1.18017952",
+        "tid": "05:37",
+        "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
         "engelsk_kilde": false
       },
       {
-        "tittel": "Fisk og egg ved skrivebordet? Hva man bør og ikke bør gjøre når man spiser lunsj på jobben",
-        "kilde": "BBC Business",
-        "tid": "00:08",
-        "lenke": "https://www.bbc.co.uk/news/articles/cwp8g4092zglo?at_medium=RSS&at_campaign=rss",
+        "tittel": "Fullfør Super Mario Bros. på under ett minutt",
+        "kilde": "Hacker News",
+        "tid": "05:06",
+        "lenke": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
         "engelsk_kilde": true
+      },
+      {
+        "tittel": "Dette endres fra nyttår: Strømregningen kan ta hele skattekuttet",
+        "kilde": "E24",
+        "tid": "04:00",
+        "lenke": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Min avdøde bror etterlot seg 70 % av boet sitt til sine favorittveldedige organisasjoner. Hvordan kan jeg omgjøre dette?",
+        "kilde": "MarketWatch",
+        "tid": "01:45",
+        "lenke": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Indias største bedriftsstridigheter som ble offentliggjort i 2026",
+        "kilde": "BBC Business",
+        "tid": "01:40",
+        "lenke": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Verdens ende? Hvorfor noen eksperter er bekymret – og andre ikke er det",
+        "kilde": "BBC Business",
+        "tid": "01:03",
+        "lenke": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Broren min tok vennligst imot faren vår – men nå kaster han søstrene mine ut av familiehjemmet vårt. Hva kan jeg gjøre?",
+        "kilde": "MarketWatch",
+        "tid": "00:00",
+        "lenke": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som uendelige?",
+        "kilde": "MarketWatch",
+        "tid": "23:45",
+        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Å gi bort 19 000 USD skattefritt høres enkelt ut – helt til familiens forventninger og betingelsene kommer i veien.",
+        "kilde": "MarketWatch",
+        "tid": "19:33",
+        "lenke": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Myndigheter offentliggjør årlige terskler for eiendelsstørrelse i henhold til forskriftene i Community Reinvestment Act",
+        "kilde": "Federal Reserve",
+        "tid": "19:00",
+        "lenke": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Saver's Match starter i 2027. Her er hvem som kan få opptil 1 000 $ til pensjon",
+        "kilde": "CNBC Top News",
+        "tid": "18:28",
+        "lenke": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Advarer mot oljeveddemål: – En farlig trade",
+        "kilde": "E24",
+        "tid": "16:54",
+        "lenke": "https://e24.no/boers-og-finans/i/Vx1V1d/advarer-mot-oljeveddemaal-en-farlig-trade?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Lavpriskjeden Poundstretcher står på randen av konkursbehandling",
+        "kilde": "BBC Business",
+        "tid": "16:18",
+        "lenke": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvem bestemmer om du er suksessrik?",
+        "kilde": "E24",
+        "tid": "15:12",
+        "lenke": "https://e24.no/karriere-og-ledelse/i/JnE7mR/hvem-bestemmer-om-du-er-suksessrik?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Starbucks skal teste nye matvarer i 2027 etter hvert som snuoperasjonen tar fart",
+        "kilde": "CNBC Top News",
+        "tid": "14:03",
+        "lenke": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Et usynlig statsbudsjett i uken",
+        "kilde": "E24",
+        "tid": "12:45",
+        "lenke": "https://e24.no/norsk-oekonomi/i/6PkQg8/et-usynlig-statsbudsjett-i-uken?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Oppsagt to dager før jul: – Krevende marked",
+        "kilde": "E24",
+        "tid": "11:28",
+        "lenke": "https://e24.no/naeringsliv/i/8PBdxE/oppsagt-to-dager-foer-jul-krevende-marked?utm_medium=rss",
+        "engelsk_kilde": false
       }
     ]
   }

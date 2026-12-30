@@ -1,0 +1,370 @@
+{
+  "dato": "2026-12-30",
+  "dato_norsk": "Onsdag 30. desember 2026",
+  "generert_kl": "11:05",
+  "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
+  "dagens_fokus": [
+    {
+      "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
+      "kilde": "CNBC Top News",
+      "tid": "10:15",
+      "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Trump sier at tålmodigheten med «det kubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer de amerikanske angrepene",
+      "kilde": "CNBC Top News",
+      "tid": "09:57",
+      "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Google sier at banebrytende KI-kode ble stjålet i et julehack",
+      "kilde": "BBC Business",
+      "tid": "10:47",
+      "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+      "kilde": "NRK Nyheter",
+      "tid": "04:50",
+      "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+      "engelsk_kilde": false
+    },
+    {
+      "tittel": "Reaksjonene mot personvernet til Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
+      "kilde": "CNBC Top News",
+      "tid": "10:31",
+      "lenke": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "engelsk_kilde": true
+    }
+  ],
+  "kategorier": {
+    "MAKRO": [
+      {
+        "tittel": "Renten på statsobligasjoner stiger litt før offentliggjøringen av Fed-referatet, ettersom tradere vurderer en renteheving i januar",
+        "kilde": "CNBC Top News",
+        "tid": "10:15",
+        "lenke": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+        "engelsk_kilde": true
+      }
+    ],
+    "MARKEDER": [
+      {
+        "tittel": "Dow og S&P 500 ser sine første «dødskryss» siden april 2025",
+        "kilde": "MarketWatch",
+        "tid": "01:33",
+        "lenke": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Nedgang på Wall Street",
+        "kilde": "E24",
+        "tid": "14:31",
+        "lenke": "https://e24.no/boers-og-finans/i/dJmVJj/forsiktig-nedgang-paa-wall-street?utm_medium=rss",
+        "engelsk_kilde": false
+      }
+    ],
+    "TEKNOLOGI": [
+      {
+        "tittel": "Google sier at banebrytende KI-kode ble stjålet i et julehack",
+        "kilde": "BBC Business",
+        "tid": "10:47",
+        "lenke": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Oracle sikrer seg opptil 15,7 milliarder dollar fra Broadcom for OpenAI-brikker, ifølge en rapport",
+        "kilde": "CNBC Top News",
+        "tid": "06:23",
+        "lenke": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Google sier at en angriper stjal koden til Gemini AI-modeller i et cyberangrep",
+        "kilde": "CNBC Top News",
+        "tid": "21:08",
+        "lenke": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "engelsk_kilde": true
+      }
+    ],
+    "GEOPOLITIKK": [
+      {
+        "tittel": "Trump sier at tålmodigheten med «det kubanske diktaturet ikke er ubegrenset», mens FNs generalsekretær fordømmer de amerikanske angrepene",
+        "kilde": "CNBC Top News",
+        "tid": "09:57",
+        "lenke": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Trump: USAs tålmodighet er ikke ubegrenset",
+        "kilde": "NRK Nyheter",
+        "tid": "04:50",
+        "lenke": "https://www.nrk.no/artikkel/trump-usas-talmodighet-er-ikke-ubegrenset-1537206",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "AI-bransjens toppledere skal møte den nye demokrat-styrte Kongressen. Hvorfor flere sikkerhetsregler kan være til fordel for Big Tech.",
+        "kilde": "MarketWatch",
+        "tid": "23:11",
+        "lenke": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      }
+    ],
+    "VILLKORT": [
+      {
+        "tittel": "Frederik gikk ned i stilling for å bake brød: – Feil å si at jeg har fri",
+        "kilde": "NRK Nyheter",
+        "tid": "10:53",
+        "lenke": "https://www.nrk.no/artikkel/frederik-gikk-ned-i-stilling-for-a-bake-brod-feil-a-si-at-jeg-har-fri-1533363",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Vis HN: Nettsteder som stengte i ferien av sikkerhetsgrunner",
+        "kilde": "Hacker News",
+        "tid": "10:37",
+        "lenke": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Forsvares av toppdommer etter banning: – Vil se følelser",
+        "kilde": "NRK Nyheter",
+        "tid": "10:33",
+        "lenke": "https://www.nrk.no/sport/carlsen-far-stotte-av-dommersjefen-etter-banne-brak-1.18098985",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Reaksjonene mot personvernet til Claude Desktop setter Anthropics sikkerhetsargumenter på prøve",
+        "kilde": "CNBC Top News",
+        "tid": "10:31",
+        "lenke": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Steinar Wangen dømt for oppfordring til selvmord i Sverige",
+        "kilde": "NRK Nyheter",
+        "tid": "10:20",
+        "lenke": "https://www.nrk.no/artikkel/steinar-wangen-domt-for-oppfordring-til-selvmord-i-sverige-1537239",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Steinar Wangen dømt i Sverige",
+        "kilde": "NRK Nyheter",
+        "tid": "10:18",
+        "lenke": "https://www.nrk.no/nyheter/steinar-wangen-domt-i-sverige-1.18098981",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "«Jeg oppdaget at han undersøkte en tur til Japan»: Min mann, 62, ønsker å pensjonere seg. Er det egoistisk å be ham vente?",
+        "kilde": "MarketWatch",
+        "tid": "10:15",
+        "lenke": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Fra diamanter til vin – luksusinvesteringer er i nedgang, men «emosjonelle utbytter» gir avkastning",
+        "kilde": "CNBC Top News",
+        "tid": "10:13",
+        "lenke": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Slik bygget NFL-stjernen Rob Gronkowski denne eiendomsporteføljen på 13 millioner dollar etter en nøktern livsstil i sine første år som proff",
+        "kilde": "MarketWatch",
+        "tid": "10:03",
+        "lenke": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Bilimportrush i Drammen: – Historisk",
+        "kilde": "E24",
+        "tid": "09:42",
+        "lenke": "https://e24.no/naeringsliv/i/4Ez2pG/bilimportrush-i-drammen-historisk?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Trodde han oppfylte alle krav – så kom avslaget",
+        "kilde": "NRK Nyheter",
+        "tid": "09:19",
+        "lenke": "https://www.nrk.no/artikkel/trodde-han-oppfylte-alle-krav-sa-kom-avslaget-1535208",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Metas KI-sjef: Mennesker er «tilbakestående»",
+        "kilde": "NRK Nyheter",
+        "tid": "08:28",
+        "lenke": "https://www.nrk.no/artikkel/metas-ki-sjef-mennesker-er-tilbakestaende-1537213",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Børsfesten bremser: – Overraskende store bevegelser",
+        "kilde": "E24",
+        "tid": "08:01",
+        "lenke": "https://e24.no/boers-og-finans/i/vkOLb5/boersfesten-fortsetter?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "En rask, formelt verifisert og pålitelig Wasm-kompilator",
+        "kilde": "Hacker News",
+        "tid": "07:55",
+        "lenke": "https://arxiv.org/abs/2612.42643",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Cyberangrep mot asiatiske banker førte til uautoriserte overføringer på 20 millioner dollar. Kundene kan oppleve lengre ventetid",
+        "kilde": "CNBC Top News",
+        "tid": "07:50",
+        "lenke": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Jens Stoltenberg åpner for å bruke mer enn handlingsregelen tilsier",
+        "kilde": "E24",
+        "tid": "07:50",
+        "lenke": "https://e24.no/norsk-oekonomi/i/qOR58L/jens-stoltenberg-aapner-for-aa-bryte-handlingsregelen?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Økende investeringer i elektrisitet forvandler livet i den globale sør",
+        "kilde": "Hacker News",
+        "tid": "07:44",
+        "lenke": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "De mest dristige bitcoin-prognosene for 2027 er her – fra 25 000 $ til 150 000 $",
+        "kilde": "CNBC Top News",
+        "tid": "06:44",
+        "lenke": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Slå nevrale nettverk med kode",
+        "kilde": "Hacker News",
+        "tid": "06:35",
+        "lenke": "https://trinkle23897.github.io/beating-neural-nets/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Forsker med tydelig beskjed til treningssentrene: – Kompetansen må opp",
+        "kilde": "NRK Nyheter",
+        "tid": "05:37",
+        "lenke": "https://www.nrk.no/nordland/forsker-ved-nih-menet-treningssentrene-ma-oke-kompetansen-for-a-ta-vare-pa-folkehelsa-1.18087047",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Fullfør Super Mario Bros. på under ett minutt",
+        "kilde": "Hacker News",
+        "tid": "05:06",
+        "lenke": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Dette endres fra nyttår: Strømregningen kan ta hele skattekuttet",
+        "kilde": "E24",
+        "tid": "04:00",
+        "lenke": "https://e24.no/norsk-oekonomi/i/0v4d2o/dette-endres-fra-nyttaar-stroemregningen-kan-ta-hele-skattekuttet?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Min avdøde bror etterlot seg 70 % av boet sitt til sine favorittveldedige organisasjoner. Hvordan kan jeg omgjøre dette?",
+        "kilde": "MarketWatch",
+        "tid": "01:45",
+        "lenke": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Indias største bedriftsstridigheter som ble offentliggjort i 2026",
+        "kilde": "BBC Business",
+        "tid": "01:40",
+        "lenke": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Verdens ende? Hvorfor noen eksperter er bekymret – og andre ikke er det",
+        "kilde": "BBC Business",
+        "tid": "01:03",
+        "lenke": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Broren min tok vennligst imot faren vår – men nå kaster han søstrene mine ut av familiehjemmet vårt. Hva kan jeg gjøre?",
+        "kilde": "MarketWatch",
+        "tid": "00:00",
+        "lenke": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som uendelige?",
+        "kilde": "MarketWatch",
+        "tid": "23:45",
+        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Å gi bort 19 000 USD skattefritt høres enkelt ut – helt til familiens forventninger og betingelsene kommer i veien.",
+        "kilde": "MarketWatch",
+        "tid": "19:33",
+        "lenke": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Myndigheter offentliggjør årlige terskler for eiendelsstørrelse i henhold til forskriftene i Community Reinvestment Act",
+        "kilde": "Federal Reserve",
+        "tid": "19:00",
+        "lenke": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Saver's Match starter i 2027. Her er hvem som kan få opptil 1 000 $ til pensjon",
+        "kilde": "CNBC Top News",
+        "tid": "18:28",
+        "lenke": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Advarer mot oljeveddemål: – En farlig trade",
+        "kilde": "E24",
+        "tid": "16:54",
+        "lenke": "https://e24.no/boers-og-finans/i/Vx1V1d/advarer-mot-oljeveddemaal-en-farlig-trade?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Lavpriskjeden Poundstretcher står på randen av konkursbehandling",
+        "kilde": "BBC Business",
+        "tid": "16:18",
+        "lenke": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvem bestemmer om du er suksessrik?",
+        "kilde": "E24",
+        "tid": "15:12",
+        "lenke": "https://e24.no/karriere-og-ledelse/i/JnE7mR/hvem-bestemmer-om-du-er-suksessrik?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Starbucks skal teste nye matvarer i 2027 etter hvert som snuoperasjonen tar fart",
+        "kilde": "CNBC Top News",
+        "tid": "14:03",
+        "lenke": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Et usynlig statsbudsjett i uken",
+        "kilde": "E24",
+        "tid": "12:45",
+        "lenke": "https://e24.no/norsk-oekonomi/i/6PkQg8/et-usynlig-statsbudsjett-i-uken?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Oppsagt to dager før jul: – Krevende marked",
+        "kilde": "E24",
+        "tid": "11:28",
+        "lenke": "https://e24.no/naeringsliv/i/8PBdxE/oppsagt-to-dager-foer-jul-krevende-marked?utm_medium=rss",
+        "engelsk_kilde": false
+      }
+    ]
+  }
+}
