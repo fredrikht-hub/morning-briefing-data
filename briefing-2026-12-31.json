@@ -1,139 +1,116 @@
 {
   "dato": "2026-12-31",
   "dato_norsk": "Torsdag 31. desember 2026",
-  "generert_kl": "12:55",
+  "generert_kl": "16:57",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
-      "tittel": "Inflasjonen i 2027 kommer tidlig: Prisene på Gemini Flash API dobles 1. januar",
-      "kilde": "Hacker News",
-      "tid": "09:58",
-      "lenke": "https://news.ycombinator.com/item?id=51130664",
-      "engelsk_kilde": true
-    },
-    {
       "tittel": "Kobberprisene stiger etter at Trump innfører en toll på 15 % på raffinert produkt",
       "kilde": "CNBC Top News",
-      "tid": "12:52",
+      "tid": "16:56",
       "lenke": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Oljeprisene stiger med 6 % etter melding om at Trump vurderer nye større angrep på Iran, og er på vei mot den største årlige oppgangen på fem år",
+      "tittel": "Oljeprisene stiger med 6 % etter melding om at Trump vurderer nye, omfattende angrep på Iran, og er på vei mot den største årlige oppgangen på fem år",
       "kilde": "CNBC Top News",
-      "tid": "10:34",
+      "tid": "16:52",
       "lenke": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Snøtrøbbel: Flere busser står i Oslo",
+      "tittel": "Kina øvde på å holde amerikanske styrker utenfor en Taiwan-konflikt, sier Pentagon",
+      "kilde": "CNBC Top News",
+      "tid": "14:38",
+      "lenke": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "Norge overtar lederskapet i OSSE",
       "kilde": "NRK Nyheter",
-      "tid": "12:23",
-      "lenke": "https://www.nrk.no/artikkel/snotrobbel-flere-busser-star-i-oslo-1537327",
+      "tid": "16:07",
+      "lenke": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337",
       "engelsk_kilde": false
     },
     {
-      "tittel": "Den usannsynlige drivkraften bak verdiaksjenes dramatiske overprestasjon i år",
-      "kilde": "MarketWatch",
-      "tid": "12:48",
-      "lenke": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "tittel": "Prognose for boligmarkedet i 2027: Renten på boliglån, boligpriser og AI som joker",
+      "kilde": "CNBC Top News",
+      "tid": "15:27",
+      "lenke": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
       "engelsk_kilde": true
     }
   ],
   "kategorier": {
     "NORGE": [
       {
-        "tittel": "Snøtrøbbel: Flere busser står i Oslo",
+        "tittel": "Norge overtar lederskapet i OSSE",
         "kilde": "NRK Nyheter",
-        "tid": "12:23",
-        "lenke": "https://www.nrk.no/artikkel/snotrobbel-flere-busser-star-i-oslo-1537327",
+        "tid": "16:07",
+        "lenke": "https://www.nrk.no/artikkel/norge-overtar-lederskapet-i-osse-1537337",
         "engelsk_kilde": false
-      }
-    ],
-    "MAKRO": [
-      {
-        "tittel": "Inflasjonen i 2027 kommer tidlig: Prisene på Gemini Flash API dobles 1. januar",
-        "kilde": "Hacker News",
-        "tid": "09:58",
-        "lenke": "https://news.ycombinator.com/item?id=51130664",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "10-årig statsobligasjonsrente stiger over 5,1 % etter at oljeprisen stiger på grunn av rapporten om Iran",
-        "kilde": "CNBC Top News",
-        "tid": "08:59",
-        "lenke": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-        "engelsk_kilde": true
       }
     ],
     "MARKEDER": [
       {
-        "tittel": "Den usannsynlige drivkraften bak verdiaksjenes dramatiske overprestasjon i år",
+        "tittel": "ServiceNow skiller seg ut på denne listen over nedslitte aksjer som forventes å komme seg i 2027",
         "kilde": "MarketWatch",
-        "tid": "12:48",
-        "lenke": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+        "tid": "16:43",
+        "lenke": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Glem «dødskrysset». Aksjemarkedet har nettopp gitt et kjøpssignal.",
-        "kilde": "MarketWatch",
-        "tid": "12:31",
-        "lenke": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+        "tittel": "Prognose for boligmarkedet i 2027: Renten på boliglån, boligpriser og AI som joker",
+        "kilde": "CNBC Top News",
+        "tid": "15:27",
+        "lenke": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Wall Streets 21 «favorittaksjer» for 2027 inkluderer én som har falt 47 % i år. I tillegg et Warren Buffett-øyeblikk vi vil sette pris på.",
-        "kilde": "MarketWatch",
-        "tid": "12:31",
-        "lenke": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-        "engelsk_kilde": true
+        "tittel": "Årets siste handelsdag på Wall Street – rykker nedover",
+        "kilde": "E24",
+        "tid": "14:30",
+        "lenke": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start?utm_medium=rss",
+        "engelsk_kilde": false
       },
       {
-        "tittel": "Etter et brutalt salg ved årets slutt ser Wall Street at Microns aksje gjenvinner sin styrke i 2027",
-        "kilde": "MarketWatch",
-        "tid": "12:30",
-        "lenke": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Husholdningenes strømregninger forventes å falle til våren – men bare med 1 %",
+        "tittel": "Strømregningene for husholdninger forventes å falle til våren – men bare med 1 %",
         "kilde": "BBC Business",
         "tid": "09:21",
         "lenke": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Børsaksjer i legemiddelselskaper i sterk vekst står overfor et utfordrende år med billigere GLP-1-er, kreftstudier og patentutløp",
+        "tittel": "Børsnoterte legemiddelselskaper i sterk vekst står overfor et utfordrende år med billigere GLP-1-er, kreftstudier og patentutløp",
         "kilde": "CNBC Top News",
         "tid": "06:00",
         "lenke": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Wall Street: Falt for tredje dag på rad",
-        "kilde": "E24",
-        "tid": "14:30",
-        "lenke": "https://e24.no/boers-og-finans/i/pMpzEG/wall-street-aapner-opp-venter-rentesignaler?utm_medium=rss",
-        "engelsk_kilde": false
       }
     ],
     "TEKNOLOGI": [
       {
-        "tittel": "Hvorfor Elon Musks mål om 1 billion $ i inntekter for SpaceX i 2027 ikke er så «utrolig» som det høres ut",
-        "kilde": "MarketWatch",
-        "tid": "12:00",
-        "lenke": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
+        "tittel": "Microsofts AI-sjef: 15 spådommer for 2027",
+        "kilde": "Hacker News",
+        "tid": "16:34",
+        "lenke": "https://news.ycombinator.com/item?id=51135083",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Aksjer i cybersikkerhet ser ut til å stige igjen i 2027, ettersom nylige KI-relaterte brudd kan være «toppen av isfjellet»",
-        "kilde": "MarketWatch",
-        "tid": "11:40",
-        "lenke": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "tittel": "OpenAI tapte mer penger på tre måneder enn Anthropic har gjort i hele sin historie",
+        "kilde": "Hacker News",
+        "tid": "15:09",
+        "lenke": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Google sier at Gemini-hackingen var vesentlig. De har ikke oppgitt hvorfor",
+        "tittel": "ChatGPT Desktop laster opp lokal kode med opplæring og analyse deaktivert",
+        "kilde": "Hacker News",
+        "tid": "15:01",
+        "lenke": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Google sier at Gemini-hackingen var vesentlig. De har ikke sagt hvorfor",
         "kilde": "CNBC Top News",
         "tid": "18:24",
         "lenke": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
@@ -144,23 +121,23 @@
       {
         "tittel": "Kobberprisene stiger etter at Trump innfører en toll på 15 % på raffinert produkt",
         "kilde": "CNBC Top News",
-        "tid": "12:52",
+        "tid": "16:56",
         "lenke": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Oljeprisene stiger med 6 % etter melding om at Trump vurderer nye større angrep på Iran, og er på vei mot den største årlige oppgangen på fem år",
+        "tittel": "Oljeprisene stiger med 6 % etter melding om at Trump vurderer nye, omfattende angrep på Iran, og er på vei mot den største årlige oppgangen på fem år",
         "kilde": "CNBC Top News",
-        "tid": "10:34",
+        "tid": "16:52",
         "lenke": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Iran advarer USA: Mer klar for krig enn noensinne",
-        "kilde": "NRK Nyheter",
-        "tid": "09:11",
-        "lenke": "https://www.nrk.no/artikkel/iran-advarer-usa-mer-klar-for-krig-enn-noensinne-1537298",
-        "engelsk_kilde": false
+        "tittel": "Kina øvde på å holde amerikanske styrker utenfor en Taiwan-konflikt, sier Pentagon",
+        "kilde": "CNBC Top News",
+        "tid": "14:38",
+        "lenke": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+        "engelsk_kilde": true
       },
       {
         "tittel": "Trump undertegner lovgivning for å forby kinesiske biler på det amerikanske markedet",
@@ -168,16 +145,149 @@
         "tid": "07:20",
         "lenke": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Kina øvde på å holde amerikanske styrker utenfor en Taiwan-konflikt, sier Pentagon",
-        "kilde": "CNBC Top News",
-        "tid": "05:39",
-        "lenke": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "engelsk_kilde": true
       }
     ],
     "VILLKORT": [
+      {
+        "tittel": "Tre viktige faktorer som vil forme den amerikanske økonomien i 2027",
+        "kilde": "MarketWatch",
+        "tid": "16:52",
+        "lenke": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvorfor formuesrådgivere skyndte seg for å få klienter inn i en strategi som  bevisst bokfører tap",
+        "kilde": "MarketWatch",
+        "tid": "16:47",
+        "lenke": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Nimony 6.0.0 – Den endelige utviklingen av Nim",
+        "kilde": "Hacker News",
+        "tid": "16:39",
+        "lenke": "https://nimony.org/version_6_0_0.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hurra for 2026. Ja, faktisk",
+        "kilde": "NRK Nyheter",
+        "tid": "16:08",
+        "lenke": "https://www.nrk.no/artikkel/hurra-for-2026-ja-faktisk-1537263",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Årets idrettsøyeblikk – hva husker du best?",
+        "kilde": "NRK Nyheter",
+        "tid": "16:08",
+        "lenke": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Hjerneforskar avlivar myte om dårleg hukommelse",
+        "kilde": "NRK Nyheter",
+        "tid": "16:06",
+        "lenke": "https://www.nrk.no/artikkel/hjerneforskar-avlivar-myte-om-darleg-hukommelse-1537328",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Antall oppsigelser i USA falt i 2026 til det laveste nivået på 57 år ifølge én målestokk. Det er både gode og dårlige nyheter.",
+        "kilde": "MarketWatch",
+        "tid": "15:37",
+        "lenke": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Lekkasjen av Guccis morselskaps administrerende direktørs uttalelser om «gale» forbrukere viser at luksusbransjen er i ferd med å miste retningen",
+        "kilde": "MarketWatch",
+        "tid": "15:32",
+        "lenke": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Sjefen din kan sette av 5 400 USD til studielånene dine i 2027. Dette bør du vite",
+        "kilde": "CNBC Top News",
+        "tid": "15:23",
+        "lenke": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvorfor har USA forbudt kinesiske biler?",
+        "kilde": "BBC Business",
+        "tid": "15:16",
+        "lenke": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Bryter USA folkeretten? Dette sier ekspertene",
+        "kilde": "NRK Nyheter",
+        "tid": "15:14",
+        "lenke": "https://www.nrk.no/artikkel/bryter-usa-folkeretten-dette-sier-ekspertene-1537242",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Vil ha regimeskifte: – Jeg tror det er i hans DNA",
+        "kilde": "NRK Nyheter",
+        "tid": "15:13",
+        "lenke": "https://www.nrk.no/artikkel/vil-ha-regimeskifte-jeg-tror-det-er-i-hans-dna-1537231",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Medicare sier at de «knuser» sløsing, svindel og misbruk med AI-støttede forhåndsgodkjenninger",
+        "kilde": "MarketWatch",
+        "tid": "15:03",
+        "lenke": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Niri 26.12 utgitt",
+        "kilde": "Hacker News",
+        "tid": "14:58",
+        "lenke": "https://lwn.net/Articles/1117144/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Bør en 35-åring kjøpe en mobilhjem? Kan du saksøke utleieren din for ikke å ha reparert heisen? Dette var de mest leste Dollar Signs-spaltene våre i 2026.",
+        "kilde": "MarketWatch",
+        "tid": "14:46",
+        "lenke": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Lave forventninger",
+        "kilde": "E24",
+        "tid": "14:43",
+        "lenke": "https://e24.no/norsk-oekonomi/i/kM35lA/lave-forventninger?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Hvordan står du økonomisk i forhold til jevnaldrende? Våre mest leste økonomihistorier svarer på dette spørsmålet og ni andre som er verdt å stille i 2027.",
+        "kilde": "MarketWatch",
+        "tid": "14:43",
+        "lenke": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Varsler taxirush: – Kommer til å bli vanvittig trykk",
+        "kilde": "NRK Nyheter",
+        "tid": "14:23",
+        "lenke": "https://www.nrk.no/artikkel/varsler-taxirush-kommer-til-a-bli-vanvittig-trykk-1537290",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Mann flys til sykehus etter snøscooterulykke på Røros",
+        "kilde": "NRK Nyheter",
+        "tid": "14:14",
+        "lenke": "https://www.nrk.no/nyheter/mann-flys-til-sykehus-etter-snoscooterulykke-pa-roros-1.18099147",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Nike: Bare kjøp det – til en lavere pris, sier Mike Khouw",
+        "kilde": "CNBC Top News",
+        "tid": "13:28",
+        "lenke": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+        "engelsk_kilde": true
+      },
       {
         "tittel": "Klæbo sikrer avtale med Salmar",
         "kilde": "E24",
@@ -186,94 +296,10 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Ytelsesprompter",
-        "kilde": "Hacker News",
-        "tid": "12:15",
-        "lenke": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Min avdøde bror etterlot seg 70 % av boet sitt til favorittveldedighetsorganisasjonene sine. Hvordan kan jeg omgjøre dette?",
-        "kilde": "MarketWatch",
-        "tid": "12:15",
-        "lenke": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
         "tittel": "Fra Gucci til Lululemon: Hvordan en sjeftabbe kan skade en bedrift",
         "kilde": "BBC Business",
         "tid": "12:06",
         "lenke": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Kvalen som stranda i Øygarden: Framleis ikkje funnen",
-        "kilde": "NRK Nyheter",
-        "tid": "12:05",
-        "lenke": "https://www.nrk.no/artikkel/kvalen-som-stranda-i-oygarden-framleis-ikkje-funnen-1537323",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Du kan være kvalifisert for mer støtte til studielån på jobben i 2027. Slik gjør du det",
-        "kilde": "CNBC Top News",
-        "tid": "12:00",
-        "lenke": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Uttalelsene fra administrerende direktør i Guccis morselskap om «gale» forbrukere viser at luksusbransjen er i ferd med å miste retningen",
-        "kilde": "MarketWatch",
-        "tid": "11:49",
-        "lenke": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Jeg har nettopp stjålet 960 $ fra spambotene på lemmy.1095.me",
-        "kilde": "Hacker News",
-        "tid": "11:11",
-        "lenke": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Warholm «tvingast» til å gjere endringar: – Leif har masa på meg i mange år",
-        "kilde": "NRK Nyheter",
-        "tid": "11:02",
-        "lenke": "https://www.nrk.no/artikkel/warholm-tvingast-til-a-gjere-endringar-leif-har-masa-pa-meg-i-mange-ar-1536813",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fullt snøkaos og kraftig vind kan stoppe Tour de Ski: – Sikkerhet er det viktigste",
-        "kilde": "NRK Nyheter",
-        "tid": "11:02",
-        "lenke": "https://www.nrk.no/artikkel/fullt-snokaos-og-kraftig-vind-kan-stoppe-tour-de-ski-sikkerhet-er-det-viktigste-1537315",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Desse endringane slår ut i lommeboka di i 2027",
-        "kilde": "NRK Nyheter",
-        "tid": "10:57",
-        "lenke": "https://www.nrk.no/artikkel/desse-endringane-slar-ut-i-lommeboka-di-i-2027-1536754",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Jenny evakuerer hestane før rakettane smell",
-        "kilde": "NRK Nyheter",
-        "tid": "10:24",
-        "lenke": "https://www.nrk.no/artikkel/jenny-evakuerer-hestane-for-rakettane-smell-1537256",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fortell HN: Godt nytt år",
-        "kilde": "Hacker News",
-        "tid": "10:11",
-        "lenke": "https://news.ycombinator.com/item?id=51130763",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "ARTEX-angrep og hvordan man stopper dem",
-        "kilde": "Hacker News",
-        "tid": "09:42",
-        "lenke": "https://stopartex.com/ttps",
         "engelsk_kilde": true
       },
       {
@@ -284,14 +310,7 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Alvorleg valdshending på sjukeheim i Bergen – person sikta for drapsforsøk",
-        "kilde": "NRK Nyheter",
-        "tid": "08:41",
-        "lenke": "https://www.nrk.no/artikkel/alvorleg-valdshending-pa-sjukeheim-i-bergen-person-sikta-for-drapsforsok-1537301",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Bet365-sjefen får en utbetaling på 276 millioner GBP, men overskuddet faller",
+        "tittel": "Bet365-sjefen får et utbytte på 276 millioner pund, men overskuddet faller",
         "kilde": "BBC Business",
         "tid": "08:11",
         "lenke": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
@@ -333,7 +352,7 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Referater viser at Fed-tjenestemenn ser for seg flere rentehevinger fremover, og at noen er åpne for større endringer",
+        "tittel": "Referatene viser at Fed-tjenestemenn ser for seg flere rentehevinger fremover, og at noen er åpne for større endringer",
         "kilde": "CNBC Top News",
         "tid": "19:43",
         "lenke": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
@@ -358,34 +377,6 @@
         "kilde": "E24",
         "tid": "18:20",
         "lenke": "https://e24.no/naeringsliv/i/lMzqE3/fyrverkeri-ser-veldig-lovende-ut?utm_medium=rss",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Konkurser blant restauranter nådde rekordhøye nivåer i 2026",
-        "kilde": "CNBC Top News",
-        "tid": "17:39",
-        "lenke": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Sjefen for eieren av Gucci beklager etter å ha sagt at de «melker» storspendere som kyr",
-        "kilde": "BBC Business",
-        "tid": "16:27",
-        "lenke": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Meta AI-sjefen beklager at han brukte skjellsord og kalte mennesker «dumme» i lekkede lydopptak",
-        "kilde": "BBC Business",
-        "tid": "15:32",
-        "lenke": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Slik investerer du som superrike i 2027",
-        "kilde": "E24",
-        "tid": "14:57",
-        "lenke": "https://e24.no/boers-og-finans/i/dJm3zJ/slik-investerer-milliardaerene-i-2027?utm_medium=rss",
         "engelsk_kilde": false
       }
     ]
