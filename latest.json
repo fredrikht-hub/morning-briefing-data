@@ -1,21 +1,14 @@
 {
   "dato": "2027-01-01",
   "dato_norsk": "Fredag 1. januar 2027",
-  "generert_kl": "17:04",
+  "generert_kl": "20:41",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
-      "tittel": "Hva om flaskehalsen er etterspørselen etter programvare, ikke tilbudet?",
-      "kilde": "Hacker News",
-      "tid": "15:43",
-      "lenke": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "Vil krigen i Iran ta slutt i 2027? Hvorfor eksperter ser for seg et langvarig dødvann",
-      "kilde": "CNBC Top News",
-      "tid": "08:05",
-      "lenke": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "tittel": "Seks aksjer som ser attraktive ut fordi de er presset ned av skattetapssalg",
+      "kilde": "MarketWatch",
+      "tid": "18:04",
+      "lenke": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "engelsk_kilde": true
     },
     {
@@ -26,60 +19,49 @@
       "engelsk_kilde": false
     },
     {
-      "tittel": "Elleville 2027-spådommer: AI-smell og Trump-avgang",
-      "kilde": "E24",
-      "tid": "07:07",
-      "lenke": "https://e24.no/internasjonal-oekonomi/i/0v4dQ6/elleville-2027-spaadommer-ai-smell-og-trump-avgang?utm_medium=rss",
-      "engelsk_kilde": false
+      "tittel": "Mannen min har to barn. Skal de få en andel av hans 401(k) på 650 000 $ ?",
+      "kilde": "MarketWatch",
+      "tid": "20:30",
+      "lenke": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "engelsk_kilde": true
     },
     {
-      "tittel": "Så mye romsøppel svevet over Norge på nyttårsaften",
-      "kilde": "NRK Nyheter",
-      "tid": "12:17",
-      "lenke": "https://www.nrk.no/artikkel/sa-mye-romsoppel-svevet-over-norge-pa-nyttarsaften-1535630",
-      "engelsk_kilde": false
+      "tittel": "«Det var åtte år med tortur»: Søsteren min tømte foreldrenes formue på 1,8 millioner dollar. Hun gjorde det så lettvint.",
+      "kilde": "MarketWatch",
+      "tid": "18:00",
+      "lenke": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "engelsk_kilde": true
+    },
+    {
+      "tittel": "«Dette holder meg våken om natten»: Kan uærlige KI-agenter tømme bankkontoen min og livsoppsparte midler?",
+      "kilde": "MarketWatch",
+      "tid": "17:45",
+      "lenke": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "engelsk_kilde": true
     }
   ],
   "kategorier": {
-    "NORGE": [
-      {
-        "tittel": "Så mye romsøppel svevet over Norge på nyttårsaften",
-        "kilde": "NRK Nyheter",
-        "tid": "12:17",
-        "lenke": "https://www.nrk.no/artikkel/sa-mye-romsoppel-svevet-over-norge-pa-nyttarsaften-1535630",
-        "engelsk_kilde": false
-      }
-    ],
     "MARKEDER": [
       {
-        "tittel": "Våre tre beste og tre dårligste aksjer i år – og hva de dårligst presterende trenger for å komme tilbake på rett spor",
-        "kilde": "CNBC Top News",
-        "tid": "19:29",
-        "lenke": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-        "engelsk_kilde": true
-      }
-    ],
-    "ENERGI_RAAVARER": [
-      {
-        "tittel": "Houthiene legger ut miner ved oljepassasjen i det sørlige Rødehavet, sier det saudiarabiske militæret",
-        "kilde": "CNBC Top News",
-        "tid": "17:45",
-        "lenke": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+        "tittel": "Seks aksjer som ser attraktive ut fordi de er presset ned av skattetapssalg",
+        "kilde": "MarketWatch",
+        "tid": "18:04",
+        "lenke": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
         "engelsk_kilde": true
       }
     ],
     "TEKNOLOGI": [
       {
-        "tittel": "Hva om flaskehalsen er etterspørselen etter programvare, ikke tilbudet?",
+        "tittel": "SpaceX overtar eierskapet til alle innspill til Grok",
         "kilde": "Hacker News",
-        "tid": "15:43",
-        "lenke": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "tid": "17:37",
+        "lenke": "https://twitter.com/Senerman/status/2138786177440219534",
         "engelsk_kilde": true
       },
       {
         "tittel": "OpenAI, Anthropic, Google, Meta og andre KI-selskaper vil bli regulert i henhold til New Yorks RAISE-lov, som trer i kraft 1. januar",
         "kilde": "CNBC Top News",
-        "tid": "11:00",
+        "tid": "17:22",
         "lenke": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
         "engelsk_kilde": true
       }
@@ -114,35 +96,119 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Trump øker tollen på biler fra Canada til 35 %",
+        "tittel": "Trump øker bilimporttollene fra Canada til 35 %",
         "kilde": "CNBC Top News",
         "tid": "23:22",
         "lenke": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Oljeprisene opplever den største årlige oppgangen på fem år mens Trump vurderer fornyede angrep på Iran",
-        "kilde": "CNBC Top News",
-        "tid": "20:07",
-        "lenke": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Kobberprisene stiger mest siden juli 2025 etter Trumps toll på 15 %",
-        "kilde": "CNBC Top News",
-        "tid": "19:21",
-        "lenke": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Krig og kjærlighet i markedene: – Et helt ekstremt år",
-        "kilde": "E24",
-        "tid": "19:20",
-        "lenke": "https://e24.no/boers-og-finans/i/z0radr/krig-og-kjaerlighet-i-markedene-et-helt-ekstremt-aar?utm_medium=rss",
-        "engelsk_kilde": false
       }
     ],
     "VILLKORT": [
+      {
+        "tittel": "Mannen min har to barn. Skal de få en andel av hans 401(k) på 650 000 $ ?",
+        "kilde": "MarketWatch",
+        "tid": "20:30",
+        "lenke": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hackere stjal krypto for 100 milliarder",
+        "kilde": "E24",
+        "tid": "20:07",
+        "lenke": "https://e24.no/boers-og-finans/i/kM3Aej/hackere-stjal-krypto-for-100-milliarder?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Fil-Cs Legacy Capability-modeller",
+        "kilde": "Hacker News",
+        "tid": "20:03",
+        "lenke": "https://fil-c.org/legacy_capability_models",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Investtech-analyse: Selg disse aksjene",
+        "kilde": "E24",
+        "tid": "19:30",
+        "lenke": "https://e24.no/boers-og-finans/i/kM37lQ/investtech-analyse-selg-disse-aksjene?utm_medium=rss",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Fortell HN: Cloudflare tok plattformen vår offline på grunn av phishing fra én kunde",
+        "kilde": "Hacker News",
+        "tid": "19:22",
+        "lenke": "https://news.ycombinator.com/item?id=51150910",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Fortell HN: Travis CI legges ned innen juli 2027",
+        "kilde": "Hacker News",
+        "tid": "18:48",
+        "lenke": "https://news.ycombinator.com/item?id=51150413",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "OoOpsie: Et nytt prosjekt fra Matt Godbolt",
+        "kilde": "Hacker News",
+        "tid": "18:32",
+        "lenke": "https://ooopsie.dev/#program=sum-array",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Støre skroter «eldrebølgen»: – Jeg vil heller kalle det «eldrekraften»",
+        "kilde": "NRK Nyheter",
+        "tid": "18:21",
+        "lenke": "https://www.nrk.no/artikkel/store-skroter-eldrebolgen-jeg-vil-heller-kalle-det-eldrekraften-1537385",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Redningsaksjon på Voss: Far og sønn reddet ned fra fjellet",
+        "kilde": "NRK Nyheter",
+        "tid": "18:04",
+        "lenke": "https://www.nrk.no/artikkel/redningsaksjon-pa-voss-far-og-sonn-reddet-ned-fra-fjellet-1537391",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "«Det var åtte år med tortur»: Søsteren min tømte foreldrenes formue på 1,8 millioner dollar. Hun gjorde det så lettvint.",
+        "kilde": "MarketWatch",
+        "tid": "18:00",
+        "lenke": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Sametings­‡presidenten i nyttårstalen: – 50.000 flere samisktalende",
+        "kilde": "NRK Nyheter",
+        "tid": "17:50",
+        "lenke": "https://www.nrk.no/artikkel/sametingspresidenten-i-nyttarstalen-50000-flere-samisktalende-1537080",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "«Dette holder meg våken om natten»: Kan uærlige KI-agenter tømme bankkontoen min og livsoppsparte midler?",
+        "kilde": "MarketWatch",
+        "tid": "17:45",
+        "lenke": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Mehl om framtida: – Absolutt klar for store oppgåver",
+        "kilde": "NRK Nyheter",
+        "tid": "17:36",
+        "lenke": "https://www.nrk.no/artikkel/mehl-om-framtida-absolutt-klar-for-store-oppgaver-1537386",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "«Jeg vil ikke ødelegge denne muligheten»: Jeg arvet en IRA på 850 000 dollar. Jeg har et boliglån på 300 000 $ med 5 % rente. Skal jeg betale det ned?",
+        "kilde": "MarketWatch",
+        "tid": "17:22",
+        "lenke": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Warren Buffett fant tre «magiske bønner» for å øke formuen din. Jeg synes de er uvurderlige.",
+        "kilde": "MarketWatch",
+        "tid": "17:15",
+        "lenke": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
       {
         "tittel": "– Må stole på at voksne folk gjør jobben sin",
         "kilde": "E24",
@@ -155,13 +221,6 @@
         "kilde": "MarketWatch",
         "tid": "17:00",
         "lenke": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Chongqing på Cyberpunk 35 mm",
-        "kilde": "Hacker News",
-        "tid": "16:32",
-        "lenke": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
         "engelsk_kilde": true
       },
       {
@@ -186,69 +245,6 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Funktor, applikativ, monade",
-        "kilde": "Hacker News",
-        "tid": "16:00",
-        "lenke": "https://vitez.me/functor-applicative-monad",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "«Jeg er ingen Warren Buffett»: Jeg solgte nettopp en eiendom for 2,5 millioner dollar. Hvordan erstatter jeg leieinntektene på 150 000 dollar i året?",
-        "kilde": "MarketWatch",
-        "tid": "16:00",
-        "lenke": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som om de var uendelige?",
-        "kilde": "MarketWatch",
-        "tid": "15:45",
-        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Alternativ fastvare for Oasis Mini-sandbord",
-        "kilde": "Hacker News",
-        "tid": "15:43",
-        "lenke": "https://thrl.ing/",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Frustrasjonene ved Show HN i KI-alderen",
-        "kilde": "Hacker News",
-        "tid": "15:42",
-        "lenke": "https://timjansen.id/p/feed/post/21",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Finansrådgiveren min sikter mot en tosifret avkastning når jeg er i 60-årene. Bør jeg være mistenksom?",
-        "kilde": "MarketWatch",
-        "tid": "15:35",
-        "lenke": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Broren min tok inn faren vår – men nå kaster han ut de to søstrene mine fra familiehjemmet vårt. Hva kan jeg gjøre?",
-        "kilde": "MarketWatch",
-        "tid": "15:32",
-        "lenke": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hvordan står du økonomisk i forhold til jevnaldrende? Våre mest leste økonomiartikler svarer på dette spørsmålet og ni andre som er verdt å stille i 2027.",
-        "kilde": "MarketWatch",
-        "tid": "14:51",
-        "lenke": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Boliglånsrentene har ligget over 7 %, noe som har gjort det til et tøft år for boligkjøpere. 2027 blir kanskje ikke så mye bedre.",
-        "kilde": "MarketWatch",
-        "tid": "14:48",
-        "lenke": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
         "tittel": "Må dele garderobe med kvinnene: – Arrangørfeil",
         "kilde": "NRK Nyheter",
         "tid": "13:11",
@@ -263,32 +259,11 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "To drept av fyrverkeri i Tyskland",
-        "kilde": "NRK Nyheter",
-        "tid": "11:41",
-        "lenke": "https://www.nrk.no/artikkel/to-drept-av-fyrverkeri-i-tyskland-1537378",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Magnus Carlsen skal bli far igjen",
-        "kilde": "NRK Nyheter",
-        "tid": "11:32",
-        "lenke": "https://www.nrk.no/artikkel/magnus-carlsen-skal-bli-far-igjen-1537376",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Strømregningene stiger for millioner av mennesker etter at prisgrensen øker med 26 %",
+        "tittel": "Strømregningene stiger for millioner av mennesker ettersom prisgrensen hopper med 26 %",
         "kilde": "BBC Business",
         "tid": "10:43",
         "lenke": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Flere universiteter krever at rektor kan sikkerhetsklareres",
-        "kilde": "NRK Nyheter",
-        "tid": "09:57",
-        "lenke": "https://www.nrk.no/artikkel/flere-universiteter-krever-at-rektor-kan-sikkerhetsklareres-1537324",
-        "engelsk_kilde": false
       },
       {
         "tittel": "Dette blir boligvinnerne i 2027",
@@ -298,24 +273,10 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Den sterkeste El Niño-fenomenet på flere tiår forventes å presse opp prisene på frakt og mat i 2027",
+        "tittel": "Det sterkeste El Niño-fenomenet på flere tiår forventes å presse opp prisene på frakt og matvarer i 2027",
         "kilde": "CNBC Top News",
         "tid": "05:01",
         "lenke": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "FAA inngår avtale om potensiell eierandel i AI-selskapet Air Space Intelligence",
-        "kilde": "CNBC Top News",
-        "tid": "21:18",
-        "lenke": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hassett sier at cyberrisikoen har falt, selv om NSA oppfordrer til raskere sikkerhetsoppgraderinger",
-        "kilde": "CNBC Top News",
-        "tid": "17:37",
-        "lenke": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
         "engelsk_kilde": true
       }
     ]
