@@ -1,9 +1,16 @@
 {
-  "dato": "2026-12-31",
-  "dato_norsk": "Torsdag 31. desember 2026",
-  "generert_kl": "22:21",
+  "dato": "2027-01-01",
+  "dato_norsk": "Fredag 1. januar 2027",
+  "generert_kl": "01:49",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
+    {
+      "tittel": "Trump øker biltollene mot Canada til 35 %",
+      "kilde": "CNBC Top News",
+      "tid": "23:22",
+      "lenke": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "engelsk_kilde": true
+    },
     {
       "tittel": "Kobberprisene stiger mest siden juli 2025 etter Trumps toll på 15 %",
       "kilde": "CNBC Top News",
@@ -12,48 +19,34 @@
       "engelsk_kilde": true
     },
     {
-      "tittel": "Trump utnevner EPA-sjef Lee Zeldin til fungerende FN-ambassadør",
+      "tittel": "Kina øvde på å holde amerikanske styrker utenfor en Taiwan-konflikt, sier Pentagon",
       "kilde": "CNBC Top News",
-      "tid": "21:18",
-      "lenke": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+      "tid": "17:03",
+      "lenke": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Oljeprisene opplever den største årlige oppgangen på fem år mens Trump vurderer fornyede angrep på Iran",
+      "tittel": "Oljeprisene opplever den største årlige oppgangen på fem år mens Trump vurderer fornyede angrep mot Iran",
       "kilde": "CNBC Top News",
       "tid": "20:07",
       "lenke": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Nvidias aksje har nettopp hatt sitt verste år siden 2022. Hvorfor analytikere satser på et stort comeback i 2027.",
-      "kilde": "MarketWatch",
-      "tid": "20:35",
-      "lenke": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-      "engelsk_kilde": true
-    },
-    {
-      "tittel": "Google behandlet samtykke som en «fartsdump» i KI-kappløpet – en feilberegning på 1 milliard USD",
-      "kilde": "Hacker News",
-      "tid": "19:27",
-      "lenke": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "engelsk_kilde": true
+      "tittel": "Krig og kjærlighet i markedene: – Et helt ekstremt år",
+      "kilde": "E24",
+      "tid": "19:20",
+      "lenke": "https://e24.no/boers-og-finans/i/z0radr/krig-og-kjaerlighet-i-markedene-et-helt-ekstremt-aar?utm_medium=rss",
+      "engelsk_kilde": false
     }
   ],
   "kategorier": {
     "MARKEDER": [
       {
-        "tittel": "Obligasjonsmarkedet sender et varsel på 5 % for aksjer og økonomien før 2027",
+        "tittel": "Obligasjonsmarkedet sender et varsel om 5 % for aksjer og økonomien før 2027",
         "kilde": "MarketWatch",
         "tid": "18:43",
         "lenke": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Hvordan aksjemarkedet har forandret seg på vei mot 2027",
-        "kilde": "MarketWatch",
-        "tid": "18:16",
-        "lenke": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
@@ -73,7 +66,7 @@
     ],
     "ENERGI_RAAVARER": [
       {
-        "tittel": "Houthi-bevegelsen legger ut miner ved oljepassasjen i det sørlige Rødehavet, sier det saudiarabiske militæret",
+        "tittel": "Houthiene legger ut miner ved oljeflaskehalsen i det sørlige Rødehavet, sier det saudiarabiske militæret",
         "kilde": "CNBC Top News",
         "tid": "17:45",
         "lenke": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
@@ -87,25 +80,18 @@
         "tid": "20:35",
         "lenke": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Google behandlet samtykke som en «fartsdump» i KI-kappløpet – en feilberegning på 1 milliard USD",
-        "kilde": "Hacker News",
-        "tid": "19:27",
-        "lenke": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-        "engelsk_kilde": true
       }
     ],
     "GEOPOLITIKK": [
       {
-        "tittel": "Trump utnevner EPA-sjef Lee Zeldin til fungerende FN-ambassadør",
+        "tittel": "Trump øker biltollene mot Canada til 35 %",
         "kilde": "CNBC Top News",
-        "tid": "21:18",
-        "lenke": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+        "tid": "23:22",
+        "lenke": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Oljeprisene opplever den største årlige oppgangen på fem år mens Trump vurderer fornyede angrep på Iran",
+        "tittel": "Oljeprisene opplever den største årlige oppgangen på fem år mens Trump vurderer fornyede angrep mot Iran",
         "kilde": "CNBC Top News",
         "tid": "20:07",
         "lenke": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
@@ -142,6 +128,83 @@
     ],
     "VILLKORT": [
       {
+        "tittel": "Person skal ha blitt knivstukket i Vadsø",
+        "kilde": "NRK Nyheter",
+        "tid": "01:44",
+        "lenke": "https://www.nrk.no/nyheter/person-skal-ha-blitt-knivstukket-i-vadso-1.18099167",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Interessant forskning fra 1926",
+        "kilde": "Hacker News",
+        "tid": "01:27",
+        "lenke": "https://bcmullins.github.io/research-from-1926/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Wriston, Havelock og muntlighetens tilbakekomst",
+        "kilde": "Hacker News",
+        "tid": "00:47",
+        "lenke": "https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Unkernel",
+        "kilde": "Hacker News",
+        "tid": "00:35",
+        "lenke": "https://simonwillison.net/2026/Dec/31/unkernel/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Eigenvektoren på 25 milliarder USD [pdf]",
+        "kilde": "Hacker News",
+        "tid": "00:33",
+        "lenke": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Spør HN: Hva forklarer Anthropics nylige rekke upopulære beslutninger?",
+        "kilde": "Hacker News",
+        "tid": "23:58",
+        "lenke": "https://news.ycombinator.com/item?id=51140488",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som om de var uendelige?",
+        "kilde": "MarketWatch",
+        "tid": "23:45",
+        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Årets mest populære Moneyist-brev kom fra en Walmart-arbeider i 70-årene",
+        "kilde": "MarketWatch",
+        "tid": "23:31",
+        "lenke": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Finansrådgiveren min sikter mot en tosifret avkastning når jeg er i 60-årene. Bør jeg være mistenksom?",
+        "kilde": "MarketWatch",
+        "tid": "23:15",
+        "lenke": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Hvordan står du økonomisk i forhold til jevnaldrende? Våre mest leste økonomihistorier svarer på dette spørsmålet og ni andre som er verdt å stille i 2027.",
+        "kilde": "MarketWatch",
+        "tid": "23:07",
+        "lenke": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
+        "kilde": "NRK Nyheter",
+        "tid": "22:27",
+        "lenke": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
+        "engelsk_kilde": false
+      },
+      {
         "tittel": "FAA inngår avtale om potensiell eierandel i AI-selskapet Air Space Intelligence",
         "kilde": "CNBC Top News",
         "tid": "21:18",
@@ -149,38 +212,10 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Opus 5.6 nekter å delta i vitser om Anthropic eller Dario",
-        "kilde": "Hacker News",
-        "tid": "21:12",
-        "lenke": "https://twitter.com/thdxr/status/2138493207973376212",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Fremtiden for trygdesystemet, Dolly Partons bo og universitetsstudenter som flytter inn i pensjonistfellesskap: Her er de mest populære pensjonshistoriene fra 2026",
+        "tittel": "Fremtiden for trygdesystemet, Dolly Partons bo og studenter som flytter inn i pensjonistfellesskap: Her er de mest populære pensjonshistoriene fra 2026",
         "kilde": "MarketWatch",
         "tid": "20:59",
         "lenke": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Grok 5",
-        "kilde": "Hacker News",
-        "tid": "20:43",
-        "lenke": "https://spacexsi.com/news/grok-5",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Eksplosjoner, branner og utslipp av giftig etylenoksid hos Dow Louisiana [pdf]",
-        "kilde": "Hacker News",
-        "tid": "20:11",
-        "lenke": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Finansrådgiveren min sikter mot en tosifret avkastning når jeg er i 60-årene. Bør jeg være mistenksom?",
-        "kilde": "MarketWatch",
-        "tid": "20:00",
-        "lenke": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
         "engelsk_kilde": true
       },
       {
@@ -191,14 +226,7 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Mennesker vil gå på månen igjen før HS2 er ferdig",
-        "kilde": "Hacker News",
-        "tid": "19:26",
-        "lenke": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Boliglånsrentene har ligget over 7 %, noe som har gjort det til et tøft år for boligkjøpere. 2027 blir kanskje ikke mye bedre.",
+        "tittel": "Boliglånsrentene har ligget fast over 7 %, noe som kroner et tøft år for boligkjøpere. 2027 blir kanskje ikke mye bedre.",
         "kilde": "MarketWatch",
         "tid": "19:21",
         "lenke": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
@@ -219,20 +247,6 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Pensjonister frykter at 401(k)-ene deres vil tømmes. Så hvorfor behandler resten av oss lønnsslippene våre som om de var uendelige?",
-        "kilde": "MarketWatch",
-        "tid": "18:15",
-        "lenke": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Internettilgang er et «essensielt verktøy for livet» – men kostnadene holder eldre mennesker offline og utsetter dem for risiko",
-        "kilde": "MarketWatch",
-        "tid": "18:01",
-        "lenke": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
         "tittel": "Hassett sier at cyberrisikoen har falt, selv om NSA oppfordrer til raskere sikkerhetsoppgraderinger",
         "kilde": "CNBC Top News",
         "tid": "17:37",
@@ -247,6 +261,13 @@
         "engelsk_kilde": false
       },
       {
+        "tittel": "Utsikter for energiinvesteringer i 2027: Fire temaer å følge med på",
+        "kilde": "CNBC Top News",
+        "tid": "17:02",
+        "lenke": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+        "engelsk_kilde": true
+      },
+      {
         "tittel": "Nye arbeidskrav for Medicaid er i ferd med å tre i kraft. Mange delstater er ikke klare",
         "kilde": "CNBC Top News",
         "tid": "16:20",
@@ -258,20 +279,6 @@
         "kilde": "NRK Nyheter",
         "tid": "16:08",
         "lenke": "https://www.nrk.no/artikkel/hurra-for-2026-ja-faktisk-1537263",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Årets idrettsøyeblikk – hva husker du best?",
-        "kilde": "NRK Nyheter",
-        "tid": "16:08",
-        "lenke": "https://www.nrk.no/artikkel/arets-idrettsoyeblikk-hva-husker-du-best-1535862",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Hjerneforskar avlivar myte om dårleg hukommelse",
-        "kilde": "NRK Nyheter",
-        "tid": "16:06",
-        "lenke": "https://www.nrk.no/artikkel/hjerneforskar-avlivar-myte-om-darleg-hukommelse-1537328",
         "engelsk_kilde": false
       },
       {
@@ -324,7 +331,7 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Bet365-sjefen får utbetalt 276 millioner pund, men overskuddet faller",
+        "tittel": "Bet365-sjefen får en utbetaling på 276 millioner pund, men overskuddet faller",
         "kilde": "BBC Business",
         "tid": "08:11",
         "lenke": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
@@ -345,24 +352,10 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Woolworths sier at et cyberangrep kostet den australske supermarkedgiganten 647 millioner dollar",
+        "tittel": "Woolworths sier at cyberangrepet kostet den australske supermarkedgiganten 647 millioner dollar",
         "kilde": "BBC Business",
         "tid": "01:52",
         "lenke": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Stigende kostnader og frykt for strømbrudd: Et innblikk i kampen for å holde lysene tent i Storbritannia",
-        "kilde": "BBC Business",
-        "tid": "00:07",
-        "lenke": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Dette lille asiatiske landet kommer til å bli det første som flyr turister med lufttaxier",
-        "kilde": "CNBC Top News",
-        "tid": "23:13",
-        "lenke": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
         "engelsk_kilde": true
       }
     ]
