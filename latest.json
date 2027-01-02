@@ -1,29 +1,29 @@
 {
-  "dato": "2027-01-01",
-  "dato_norsk": "Fredag 1. januar 2027",
-  "generert_kl": "22:28",
+  "dato": "2027-01-02",
+  "dato_norsk": "Lørdag 2. januar 2027",
+  "generert_kl": "01:52",
   "intro": "Oversikt over markedsrelevante nyheter fra de siste 24 timene.",
   "dagens_fokus": [
     {
-      "tittel": "Storbritannia trekker tilbake ambassadeansatte fra Iran mens Trump vurderer større militære angrep",
+      "tittel": "Trump sier at USA har gjennomført luftangrep mot Iran",
       "kilde": "CNBC Top News",
-      "tid": "21:01",
-      "lenke": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "tid": "01:47",
+      "lenke": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "engelsk_kilde": true
     },
     {
-      "tittel": "Trump varsler nye tollsatser",
-      "kilde": "E24",
-      "tid": "12:48",
-      "lenke": "https://e24.no/internasjonal-oekonomi/i/g30gK9/trump-varsler-nye-tollsatser-dette-gjelder-for-biler-moebler-og-kobber?utm_medium=rss",
-      "engelsk_kilde": false
-    },
-    {
-      "tittel": "Mannen min har to barn. Skal de få en andel av hans 401(k) på 650 000 $?",
+      "tittel": "Oljeprisene stiger, bitcoin faller når USA og Israel setter i gang nye angrep mot Iran",
       "kilde": "MarketWatch",
-      "tid": "20:30",
-      "lenke": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "tid": "01:16",
+      "lenke": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
       "engelsk_kilde": true
+    },
+    {
+      "tittel": "Israel: Iran har skutt missiler mot Israel",
+      "kilde": "NRK Nyheter",
+      "tid": "23:57",
+      "lenke": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
+      "engelsk_kilde": false
     },
     {
       "tittel": "Seks aksjer som ser attraktive ut fordi de er presset ned av skattetapssalg",
@@ -33,10 +33,10 @@
       "engelsk_kilde": true
     },
     {
-      "tittel": "Helios (YC F26) ansetter en grunnleggeringeniør i Boston",
+      "tittel": "OpenAudible er avviklet",
       "kilde": "Hacker News",
-      "tid": "21:00",
-      "lenke": "https://www.heliosinc.ai/engineer",
+      "tid": "00:52",
+      "lenke": "https://openaudible.org/",
       "engelsk_kilde": true
     }
   ],
@@ -52,7 +52,7 @@
     ],
     "TEKNOLOGI": [
       {
-        "tittel": "OpenAI, Anthropic, Google, Meta og andre KI-selskaper vil bli regulert i henhold til New Yorks RAISE-lov, som trer i kraft 1. januar",
+        "tittel": "OpenAI, Anthropic, Google, Meta og andre AI-selskaper vil bli regulert i henhold til New Yorks RAISE-lov, som trer i kraft 1. januar",
         "kilde": "CNBC Top News",
         "tid": "17:22",
         "lenke": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
@@ -61,11 +61,32 @@
     ],
     "GEOPOLITIKK": [
       {
-        "tittel": "Storbritannia trekker tilbake ambassadeansatte fra Iran mens Trump vurderer større militære angrep",
+        "tittel": "Trump sier at USA har gjennomført luftangrep mot Iran",
         "kilde": "CNBC Top News",
-        "tid": "21:01",
-        "lenke": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+        "tid": "01:47",
+        "lenke": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
         "engelsk_kilde": true
+      },
+      {
+        "tittel": "Oljeprisene stiger, bitcoin faller når USA og Israel setter i gang nye angrep mot Iran",
+        "kilde": "MarketWatch",
+        "tid": "01:16",
+        "lenke": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Israel: Iran har skutt missiler mot Israel",
+        "kilde": "NRK Nyheter",
+        "tid": "23:57",
+        "lenke": "https://www.nrk.no/nyheter/israel_-iran-har-skutt-missiler-mot-israel-1.18099212",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "USA og Israel har angrepet Iran",
+        "kilde": "NRK Nyheter",
+        "tid": "22:51",
+        "lenke": "https://www.nrk.no/artikkel/usa-og-israel-har-angrepet-iran-1537395",
+        "engelsk_kilde": false
       },
       {
         "tittel": "Trump varsler nye tollsatser",
@@ -73,13 +94,6 @@
         "tid": "12:48",
         "lenke": "https://e24.no/internasjonal-oekonomi/i/g30gK9/trump-varsler-nye-tollsatser-dette-gjelder-for-biler-moebler-og-kobber?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Vil krigen i Iran ta slutt i 2027? Hvorfor eksperter ser for seg et langvarig dødvann",
-        "kilde": "CNBC Top News",
-        "tid": "08:05",
-        "lenke": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-        "engelsk_kilde": true
       },
       {
         "tittel": "Elleville 2027-spådommer: AI-smell og Trump-avgang",
@@ -94,16 +108,44 @@
         "tid": "04:10",
         "lenke": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Trump øker bilimporttollene fra Canada til 35 %",
-        "kilde": "CNBC Top News",
-        "tid": "23:22",
-        "lenke": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-        "engelsk_kilde": true
       }
     ],
     "VILLKORT": [
+      {
+        "tittel": "OpenAudible er avviklet",
+        "kilde": "Hacker News",
+        "tid": "00:52",
+        "lenke": "https://openaudible.org/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Overgår Rusts HashMap med 300 linjer C",
+        "kilde": "Hacker News",
+        "tid": "23:40",
+        "lenke": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "AFP: Eksplosjoner i Teheran",
+        "kilde": "NRK Nyheter",
+        "tid": "22:45",
+        "lenke": "https://www.nrk.no/nyheter/afp_-eksplosjoner-i-teheran-1.18099211",
+        "engelsk_kilde": false
+      },
+      {
+        "tittel": "Er det noe igjen av drømmen om kald fusjon?",
+        "kilde": "Hacker News",
+        "tid": "22:25",
+        "lenke": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+        "engelsk_kilde": true
+      },
+      {
+        "tittel": "Weirdstuff Warehouse åpner igjen",
+        "kilde": "Hacker News",
+        "tid": "22:17",
+        "lenke": "https://weirdstuff.com/",
+        "engelsk_kilde": true
+      },
       {
         "tittel": "Gucci-eier kasserte 157.000 vesker og andre lærprodukter i 2025",
         "kilde": "NRK Nyheter",
@@ -119,38 +161,17 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Helios (YC F26) ansetter en grunnleggeringeniør i Boston",
+        "tittel": "Helios (YC F26) søker en grunnleggende ingeniør i Boston",
         "kilde": "Hacker News",
         "tid": "21:00",
         "lenke": "https://www.heliosinc.ai/engineer",
         "engelsk_kilde": true
       },
       {
-        "tittel": "Gjenkjenning av tale uten KI på bare 18 KiB C-kode",
-        "kilde": "Hacker News",
-        "tid": "20:54",
-        "lenke": "https://arxiv.org/abs/2612.49265",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Vis HN: Matematikkferdighetstrær",
-        "kilde": "Hacker News",
-        "tid": "20:53",
-        "lenke": "https://mathy.game/skill-trees",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Mannen min har to barn. Skal de få en andel av hans 401(k) på 650 000 $?",
+        "tittel": "Mannen min har to barn. Skal de få en andel av hans 401(k) på 650 000 $ ?",
         "kilde": "MarketWatch",
         "tid": "20:30",
         "lenke": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "ePub-utgaven av Joy of Cooking fra 1931 er klar for telefonen eller e-leseren din",
-        "kilde": "Hacker News",
-        "tid": "20:14",
-        "lenke": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
         "engelsk_kilde": true
       },
       {
@@ -159,13 +180,6 @@
         "tid": "20:07",
         "lenke": "https://e24.no/boers-og-finans/i/kM3Aej/hackere-stjal-krypto-for-100-milliarder?utm_medium=rss",
         "engelsk_kilde": false
-      },
-      {
-        "tittel": "Fil-Cs eldre kapasitetsmodeller",
-        "kilde": "Hacker News",
-        "tid": "20:03",
-        "lenke": "https://fil-c.org/legacy_capability_models",
-        "engelsk_kilde": true
       },
       {
         "tittel": "Investtech-analyse: Selg disse aksjene",
@@ -203,18 +217,11 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "«Dette holder meg våken om natten»: Kan skurkaktige KI-agenter tømme bankkontoen min og hele livsoppsparingen min?",
+        "tittel": "«Dette holder meg våken om natten»: Kan skurkaktige KI-agenter tømme bankkontoen min og livsoppsparte midler?",
         "kilde": "MarketWatch",
         "tid": "17:45",
         "lenke": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "engelsk_kilde": true
-      },
-      {
-        "tittel": "Mehl om framtida: – Absolutt klar for store oppgåver",
-        "kilde": "NRK Nyheter",
-        "tid": "17:36",
-        "lenke": "https://www.nrk.no/artikkel/mehl-om-framtida-absolutt-klar-for-store-oppgaver-1537386",
-        "engelsk_kilde": false
       },
       {
         "tittel": "«Jeg vil ikke ødelegge denne muligheten»: Jeg arvet en IRA på 850 000 dollar. Jeg har et boliglån på 300 000 $ med 5 % rente. Skal jeg betale det ned?",
@@ -245,28 +252,7 @@
         "engelsk_kilde": true
       },
       {
-        "tittel": "Vinddrama for landslagstreneren: –⁠ Trodde jeg skulle dø",
-        "kilde": "NRK Nyheter",
-        "tid": "16:11",
-        "lenke": "https://www.nrk.no/artikkel/vinddrama-for-landslagstreneren-trodde-jeg-skulle-do-1537381",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Mann i 70-årene varetektsfengslet – siktet for drapsforsøk på kvinne i 90-årene",
-        "kilde": "NRK Nyheter",
-        "tid": "16:07",
-        "lenke": "https://www.nrk.no/artikkel/mann-i-70-arene-varetektsfengslet-siktet-for-drapsforsok-pa-kvinne-i-90-arene-1537384",
-        "engelsk_kilde": false
-      },
-      {
-        "tittel": "Min venn gjennom 35 år er besatt av andres penger. Bør jeg avslutte vennskapet vårt i det nye året?",
-        "kilde": "MarketWatch",
-        "tid": "16:01",
-        "lenke": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-        "engelsk_kilde": true
-      },
-      {
-        "tittel": "Strømregningene stiger for millioner av mennesker etter at prisgrensen øker med 26 %",
+        "tittel": "Strømregningene stiger for millioner av mennesker ettersom prisgrensen hopper opp 26 %",
         "kilde": "BBC Business",
         "tid": "10:43",
         "lenke": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -280,7 +266,7 @@
         "engelsk_kilde": false
       },
       {
-        "tittel": "Det sterkeste El Niño-fenomenet på flere tiår forventes å presse opp prisene på frakt og mat i 2027",
+        "tittel": "Den sterkeste El Niño-fenomenet på flere tiår forventes å presse opp prisene på frakt og mat i 2027",
         "kilde": "CNBC Top News",
         "tid": "05:01",
         "lenke": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
